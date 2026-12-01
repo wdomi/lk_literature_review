@@ -5,21 +5,24 @@
 /* Layout: single reading column; sticky control bar (group-by switch, tag chips, search); grouped cards below. */
 :root {
   --bg: #f4f6f5; --surface: #ffffff; --fg: #17201e; --muted: #5b6965; --line: #d8e0dd;
-  --accent: #1f6f5c; --accent-soft: #e0eee8; --gold: #8a5a00; --gold-soft: #f6ead2; --drop: #9a3b2e; --drop-soft: #f6e6e2;
+  --accent: #1f6f5c; --accent-soft: #e0eee8; --gold: #8a5a00; --gold-soft: #f6ead2; --drop: #9a3b2e; --drop-soft: #f6e6e2; --art-blend: multiply;
   --f-display: "IBM Plex Serif", Georgia, serif;
   --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --f-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #101715; --surface: #17201d; --fg: #e2eae7; --muted: #94a39e; --line: #2a3733;
-  --accent: #5fc0a3; --accent-soft: #1c2f28; --gold: #e3b35c; --gold-soft: #33291a; --drop: #e48d7e; --drop-soft: #3a2320; color-scheme: dark } }
+  --accent: #5fc0a3; --accent-soft: #1c2f28; --gold: #e3b35c; --gold-soft: #33291a; --drop: #e48d7e; --drop-soft: #3a2320; --art-blend: normal; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #101715; --surface: #17201d; --fg: #e2eae7; --muted: #94a39e; --line: #2a3733;
-  --accent: #5fc0a3; --accent-soft: #1c2f28; --gold: #e3b35c; --gold-soft: #33291a; --drop: #e48d7e; --drop-soft: #3a2320; color-scheme: dark }
+  --accent: #5fc0a3; --accent-soft: #1c2f28; --gold: #e3b35c; --gold-soft: #33291a; --drop: #e48d7e; --drop-soft: #3a2320; --art-blend: normal; color-scheme: dark }
 body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
 .wrap { max-width: 880px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
-header.intro { padding-block: 28px 14px; }
+header.intro { padding-block: 28px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; align-items: start; }
+/* Month illustration: top right of the header; files in reviews/img/MM_month.jpg (one per calendar month). */
+.month-art { width: 240px; height: auto; border-radius: 8px; display: block; mix-blend-mode: var(--art-blend); }
+@media (max-width: 640px) { header.intro { grid-template-columns: 1fr; } .month-art { width: 100%; max-width: 360px; grid-row: 1; } }
 .eyebrow { font-family: var(--f-mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 h1 { font-family: var(--f-display); font-weight: 600; font-size: 1.9rem; margin: 4px 0 6px; text-wrap: balance; }
 .intro p { margin: 0; color: var(--muted); max-width: 65ch; }
@@ -68,9 +71,12 @@ footer { color: var(--muted); font-size: .8rem; padding-block: 0 40px; }
 </style>
 
 <header class="intro wrap">
+  <div>
   <div class="eyebrow">Monthly journal review · online Nov 1–30, 2026</div>
   <h1>Journal Review, November 2026</h1>
   <p>The group's 89 picks for November: 8 papers on our own species and 81 others in conservation genetics, inbreeding, population-genetic theory and related fields. You can sort the list by topic, journal or score, filter by tag, and click a title to open the paper. If you think a paper isn't relevant for the group, click "Not relevant" on the right of it. Your vote counts once, and you can take it back by clicking again.</p>
+  </div>
+  <img class="month-art" src="img/11_november.jpg" width="640" height="427" alt="Illustration: African wild dogs in reading glasses reading ecology and conservation journals">
 </header>
 
 <div class="bar">

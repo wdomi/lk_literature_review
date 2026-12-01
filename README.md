@@ -8,6 +8,7 @@ This repository holds the group's literature screening profile, so that anyone w
 |---|---|
 | `selection-rules.md` | The screening profile: journals to monitor (Tier A/B), 14 topic clusters with keywords, include/exclude rules, 0–6 scoring, tags, and the ready-made task prompt (section 5). |
 | `reviews/` | Finished monthly reviews, `YYYY-MM.md` plus a plain-text `YYYY-MM.txt`. Create the folder with the first review. |
+| `reviews/img/` | One illustration per calendar month, `MM_month.jpg` (640 px web copies; full-size originals in the project files under `images/journal-review/`), plus a spare `spare_frog.jpg`. The review page `YYYY-MM.html` shows the month's image top right of the header: set `src="img/MM_month.jpg"` on the `month-art` image. |
 | `CLAUDE.md` | Short pointer so a Claude session opened on this repo knows what to do. |
 
 ## Running the monthly screening
