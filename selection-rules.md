@@ -122,7 +122,7 @@ These two rules are applied before the hard includes, conditional includes and h
 | Bearded vulture | `bearded vulture`, `lammergeier`, `lammergeyer`, `Gypaetus barbatus` |
 | White-throated dipper | `Cinclus cinclus`, `white-throated dipper`, `Eurasian dipper`, `dipper`, `Wasseramsel`, also other `Cinclus` species |
 
-A paper can carry both tags (e.g. own work on ibex). Report priority picks with their normal score for reference, but they are never dropped for a low score and do not count towards the volume cutoff in 4.5.
+A paper can carry both tags (e.g. own work on ibex). Report priority picks with their normal score for reference, but they are never dropped for a low score and are listed in addition to the papers selected under 4.4.
 
 ### 4.1 Hard includes (select whenever the journal is in scope)
 
@@ -168,7 +168,7 @@ Report everything scoring ≥ 3; report score 2 items only in a short "borderlin
 
 ### 4.5 Volume guidance
 
-The reviews average **25–40 papers per month** across all journals. If a month yields far more, raise the cutoff to score ≥ 4 rather than dropping journals, so that coverage stays even. Never apply the raised cutoff to priority picks.
+There is **no cap** on the number of papers per month: report every paper that meets the cutoff in 4.4 (score ≥ 3, or ≥ 4 for the loose-fit journals in section 2), however many there are. Do not raise the cutoff or drop journals to shorten the list. Earlier reviews averaged 25–40 papers per month, but that is not a limit.
 
 ### 4.6 Tags
 

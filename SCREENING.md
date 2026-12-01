@@ -38,14 +38,16 @@ Method:
    Alice Brambilla) and the focal species (ibex incl. Capra spp., song sparrow, bearded vulture,
    Cinclus cinclus). Confirm author identity by affiliation when the name is ambiguous.
 3. Rank the remaining records by the topic keywords in section 3, screen titles, then read
-   abstracts (Europe PMC / PubMed / Crossref) for the top candidates and score them per 4.4.
-4. Keep every priority pick, plus at most the 20 best other papers. Put score-2 and near-miss
+   abstracts (Europe PMC / PubMed / Crossref) for every plausible candidate and score them per 4.4.
+4. Keep every priority pick plus EVERY other paper scoring >= 3 (>= 4 for Ecology and Evolution,
+   PLOS ONE, Scientific Reports). Do NOT cap the number of papers. Put score-2 and near-miss
    papers in a short Borderline list.
 5. Check that every DOI resolves.
 
 Output, in the section 5 format (short entries: title; journal · first author et al.; DOI;
 one distilled sentence; Topics by name | Score | Tags):
-- "## Important" (priority picks), then the top 20, then "Borderline".
+- "## Important" (priority picks), then all selected papers grouped by journal (highest score
+  first within each journal), then "Borderline".
 - Start with two lines on method and gaps (journals with no abstracts, sources that failed).
 - Save as reviews/YYYY-MM.md plus a plain-text copy reviews/YYYY-MM.txt for copy-pasting.
 ```
