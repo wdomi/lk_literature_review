@@ -1,0 +1,248 @@
+LITERATURE SCREENING - NOVEMBER 2026
+
+Online publication dates 2026-11-01 to 2026-11-30. Screened following selection-rules.md (sections 4.0–4.5, format of section 5).
+
+Method. All Tier A journals plus the Tier B journals were pulled from Crossref by ISSN and online date: 3,821 records, with 3,283 left after removing errata and clearly off-scope items. Records were ranked by the section 3 keywords, and abstracts for the top candidates came from Crossref, OpenAlex and Europe PMC. Priority picks were searched across all journals and preprints in Europe PMC, PubMed, OpenAlex and Crossref (author and species queries), and author identity was checked against affiliation.
+Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, AJHG, Biological Conservation, Cell, Science Advances) register no online date in Crossref, so their records were taken by Crossref creation date. Annual Reviews items dated November were published online in August and were excluded. Theoretical Population Biology returned no November records. Many Wiley and Nature-group records carry no abstract in Crossref, so their pre-ranking was on title only. doi.org could not be reached from the session, so DOIs were checked against Crossref registration instead. No paper by Lukas Keller, Iris Biebach or Alice Brambilla had an online date in November. The Galápagos tree-finch supergene paper in Nature Communications went online on 11 October, so it belongs to the October screen.
+
+
+== Important ==
+
+1. Evolutionary dynamics of adaptive introgression and balancing selection in domestic and wild Capra species
+   Communications Biology · Pogorevc et al.
+   https://doi.org/10.1038/s42003-026-11159-y
+   Whole genomes of 164 Capra, including Alpine, Iberian and Siberian ibex, confirm a goat × ibex hybrid with fertile backcrosses and identify ancient pre-domestication introgression enriched for olfactory and immune genes. Some apparent introgression signals instead reflect balancing selection.
+   Topics: Hybridisation & introgression, Domestication | Score: 4 | Tags: important species, #ibex
+
+2. Seeking coolness and shelter: behavioural responses of a large ungulate to severe weather conditions
+   Landscape Ecology · Bonaglia et al.
+   https://doi.org/10.1007/s10980-026-02490-0
+   GPS step-selection analysis of 21 Alpine ibex in the Swiss National Park shows them moving upslope and choosing rugged, shaded, less productive terrain in hot weather, so microhabitats act as thermal refuges.
+   Topics: Global change responses | Score: 2 | Tags: important species, #ibex
+
+3. Post-Release Movement, Site Fidelity and Habitat Selection of Reintroduced Nubian Ibex Capra nubiana in Albaidah National Park, Saudi Arabia
+   Animals · Al Boug et al.
+   https://doi.org/10.3390/ani16223614
+   GPS tracking of captive-born Nubian ibex after release shows stable home ranges of 54–175 km², repeated use of familiar areas and selection for rugged terrain.
+   Topics: Conservation (reintroduction) | Score: 3 | Tags: important species, #ibex
+
+4. Species-Specific Differences in Post-Thaw Sperm Quality Following Cryopreservation with Two Extenders in Arabian Oryx (Oryx leucoryx) and Nubian Ibex (Capra nubiana)
+   Veterinary Sciences · Al-Ghadi et al.
+   https://doi.org/10.3390/vetsci13121294
+   Compares post-thaw sperm quality under two extenders in Nubian ibex and Arabian oryx for ex situ genetic resource banking. Only a stub abstract was available.
+   Topics: Conservation (ex situ) | Score: 3 | Tags: important species, #ibex
+
+5. Old goats: wise goats—allonursing in 3 caprine species
+   Journal of Mammalogy · Gloneková et al.
+   https://doi.org/10.1093/jmammal/gyag090
+   The first records of allonursing in Siberian ibex, markhor and West Caucasian tur in zoos support the milk-evacuation and parenting hypotheses, not kin selection.
+   Topics: Life history & behaviour | Score: 2 | Tags: important species, #ibex
+
+6. Host and anatomical filters prevent microbiome convergence in avian scavengers
+   PNAS · Margalida et al.
+   https://doi.org/10.1073/pnas.2626358123
+   Across 155 birds from all four European vultures (including bearded vulture) and red kite, host species explains more microbiome variation than body site, so shared carrion exposure does not homogenise their bacteria.
+   Topics: Host–pathogen & disease | Score: 3 | Tags: important species
+
+7. Seeing danger? Visual constraints and collision risk in the Bearded Vulture Gypaetus barbatus
+   bioRxiv (preprint) · Potier et al.
+   https://doi.org/10.64898/2026.11.03.763928
+   Bearded vultures have no frontal blind spot and high acuity but very low contrast sensitivity, which likely drives their collisions with power lines and similar structures and points to high-contrast markers as mitigation.
+   Topics: Conservation, Global change responses | Score: 2 | Tags: important species
+
+8. Spatial scale and site fidelity shape the correlation between blood and feather mercury in a riverine bird
+   EcoEvoRxiv (preprint) · Hinninger et al.
+   https://doi.org/10.32942/x2840g
+   In 199 white-throated dippers on eight French rivers, blood and feather mercury correlate strongly among rivers but hardly within them, and correlate more strongly in site-faithful birds. This matters for choosing the tissue in contaminant monitoring.
+   Topics: Biodiversity monitoring | Score: 3 | Tags: important species
+
+9. The fats and the furious: An aggressive interaction and season alter circulating medium and long chain fatty acids in a wild songbird
+   Research Square (preprint) · Plumier et al.
+   https://doi.org/10.21203/rs.3.rs-11698764/v1
+   In wild male song sparrows, season dominates plasma fatty-acid profiles, and a 10-min simulated territorial intrusion lowers total fatty acids and raises vulnerability to lipid peroxidation.
+   Topics: Life history & behaviour | Score: 0 | Tags: important species
+
+
+== Nature Ecology & Evolution ==
+
+1. Lynx reintroduction from a bottlenecked source exposes a lethal genetic defect
+   Nature Ecology & Evolution · Niehaus et al.
+   https://doi.org/10.1038/s41559-026-03204-0
+   This is the first causal lethal variant found in a wild population: a recessive loss-of-function allele causing fatal organ mineralisation in reintroduced Swiss lynx, traced to one bottlenecked source population.
+   Topics: Conservation genomics, Genetic load | Score: 5 | Tags:
+
+
+== Proceedings of the Royal Society B ==
+
+1. Inevitable fates? The recovery potential of small populations
+   Proceedings of the Royal Society B · Smith et al.
+   https://doi.org/10.1098/rspb.2026.2436
+   Of all 147 bird and mammal species that fell below 50 wild individuals since 1950, most that received targeted conservation recovered. Small-population effects therefore rarely make extinction inevitable.
+   Topics: Conservation genetics, Extinction risk | Score: 5 | Tags:
+
+
+== Journal of Animal Ecology ==
+
+1. Sex-specific cumulative effects of inbreeding on lifetime fitness in purple-crowned fairy-wrens
+   Journal of Animal Ecology · Evans et al.
+   https://doi.org/10.1111/1365-2656.70412
+   Two decades of lifetime fitness data with genomic inbreeding in an endangered wren show no inbreeding effect on first-year survival but cumulative, sex-specific inbreeding depression across later life stages.
+   Topics: Inbreeding depression, Life history | Score: 5 | Tags:
+
+
+== American Naturalist ==
+
+1. Lifetime fitness benefits of short-distance dispersal are associated with inbreeding tolerance despite multiple inbreeding avoidance mechanisms
+   American Naturalist · Shah et al.
+   https://doi.org/10.1086/744808
+   In 32 years of Florida scrub-jay data, short dispersal and re-pairing near home raise mate relatedness. Lifetime fitness benefits of staying close outweigh inbreeding costs, which explains inbreeding tolerance.
+   Topics: Inbreeding, Dispersal, Mate choice | Score: 4 | Tags:
+
+
+== G3: Genes, Genomes, Genetics ==
+
+1. Chromosome-level assembly and population-scale genomics in an intensively monitored wild bird, the Seychelles warbler
+   G3 · Lee et al.
+   https://doi.org/10.1093/g3journal/jkag307
+   This genomic toolkit for a bottlenecked, long-term study population combines a 31-chromosome reference with imputed whole genomes for 1,935 individuals linked to a genomic pedigree and 30 years of phenotypes.
+   Topics: Genomic resources, Conservation genomics | Score: 5 | Tags: #data
+
+2. The joint impact of deleterious mutations, dominance, and gene flow on linked neutral variation in structured populations
+   G3 · Lesturgie et al.
+   https://doi.org/10.1093/g3journal/jkag316
+   Simulations of isolation-with-migration models show that background selection and associative overdominance from deleterious mutations distort the diversity and differentiation statistics used for demographic inference in structured populations.
+   Topics: Linked selection, Demographic inference | Score: 4 | Tags:
+
+
+== Genetics ==
+
+1. The effect of a reduction in population size on mean fitness and inbreeding depression
+   Genetics · López-Cortegano et al.
+   https://doi.org/10.1093/genetics/iyag321
+   Theory and simulations predict how mean fitness and inbreeding depression change after a bottleneck from mutation–selection–drift equilibrium, including when purging lets fitness recover.
+   Topics: Genetic load & purging, Population genetic theory | Score: 4 | Tags:
+
+
+== Molecular Biology and Evolution ==
+
+1. Recognizing and Mitigating Reference Bias in Population Genomics
+   Molecular Biology and Evolution · Cerca et al.
+   https://doi.org/10.1093/molbev/msag282
+   A literature survey shows that mapping to a single, often heterospecific, reference distorts population-genetic, phylogenetic, structural-variant and expression inference. It gives practical mitigation guidance for biodiversity genomics.
+   Topics: Methods, Population genomics | Score: 5 | Tags: #review, #methods
+
+
+== Molecular Ecology Resources ==
+
+1. Breath to Genome: Whole Genome Sequencing of Large Whales From Blow Sampling
+   Molecular Ecology Resources · O'Mahony et al.
+   https://doi.org/10.1111/1755-0998.70219
+   Drone-collected blow from humpback whales yields nuclear and mitochondrial whole genomes of population-genomic quality, offering a non-invasive alternative to biopsy darting.
+   Topics: Methods, Genetic monitoring | Score: 5 | Tags: #methods
+
+
+== Molecular Ecology ==
+
+1. From Founder Events to Genetic Recovery? Three Decades of Wolf Expansion Across the Italian Alps
+   Molecular Ecology · Rolle et al.
+   https://doi.org/10.1111/mec.70639
+   Twenty-seven years of non-invasive monitoring of 1,584 Alpine wolves show persistent west–east differentiation from two founder events and connectivity-dependent trends in Ne during recolonisation.
+   Topics: Conservation genomics, Population structure & gene flow | Score: 4 | Tags:
+
+2. Demographic and Selection Inference in Inversion-Rich Genomes
+   Molecular Ecology · Zieliński et al.
+   https://doi.org/10.1111/mec.70687
+   Polymorphic inversions create long haplotypes and elevated LD that can mimic demographic events or selection, so standard population-genomic scans and demographic inference can be biased in inversion-rich genomes.
+   Topics: Demographic inference, Chromosome biology | Score: 4 | Tags: #methods
+
+
+== Conservation Genetics ==
+
+1. Genomic and dietary insights from non-invasive sampling of western capercaillie in Tyresta National Park (Sweden)
+   Conservation Genetics · van der Valk et al.
+   https://doi.org/10.1007/s10592-026-01852-0
+   Low-coverage whole genomes from 272 feather and faeces samples give heterozygosity, ROH, relatedness and diet for a remnant capercaillie population. Feathers performed best.
+   Topics: Conservation genomics, Methods | Score: 5 | Tags: #methods
+
+2. Genetic rescue despite outbreeding depression
+   Conservation Genetics · Fitzpatrick
+   https://doi.org/10.1007/s10592-026-01856-w
+   Simple population-genetic and demographic models show that genetic rescue can still succeed when outbreeding depression occurs, provided recombination and selection purge the incompatibilities. Evidence of outbreeding depression alone should not veto augmentation.
+   Topics: Genetic rescue, Population genetic theory | Score: 4 | Tags:
+
+
+== Evolutionary Applications ==
+
+1. Genomic Forecasts of Maladaptation in Lycaeides Butterflies
+   Evolutionary Applications · Goodwin et al.
+   https://doi.org/10.1111/eva.70367
+   This study tests genomic offsets for past, present and future climates against demographic parameters inferred from genomic data, assessing how well offsets actually predict maladaptation.
+   Topics: Local adaptation, Global change responses | Score: 5 | Tags:
+
+2. Assessing the Potential for Genetic Rescue in Critically Endangered Saimaa Salmon: Early Viability and Genomic Outcomes via First Backcrossing
+   Evolutionary Applications · Janhunen et al.
+   https://doi.org/10.1111/eva.70349
+   First-generation backcrosses of bottlenecked Saimaa salmon with Baltic salmon survived better as fry than purebreds, supporting cautious genetic rescue.
+   Topics: Genetic rescue, Hybridisation | Score: 4 | Tags:
+
+
+== Conservation Biology ==
+
+1. Building evolutionary resilience as a framework for managing safe haven populations
+   Conservation Biology · Slavenko et al.
+   https://doi.org/10.1111/cobi.70421
+   This framework, backed by genetic simulations, manages isolated predator-free safe havens as a metapopulation along environmental gradients, with planned gene flow to keep adaptive capacity.
+   Topics: Conservation genetics, Gene flow management | Score: 4 | Tags:
+
+
+== Philosophical Transactions B ==
+
+1. Disentangling the paradox of inbreeding and telomere dynamics
+   Philosophical Transactions B · Pepke et al.
+   https://doi.org/10.1098/rstb.2026.0110
+   This synthesis finds a contrast: comparisons among species or strains link inbreeding to longer telomeres, whereas individual-level inbreeding in natural populations tends to predict shorter telomeres.
+   Topics: Inbreeding depression, Ageing | Score: 4 | Tags: #review
+
+
+== Trends in Ecology & Evolution ==
+
+1. Toward scalable population genomics from environmental DNA
+   Trends in Ecology & Evolution · Faure et al.
+   https://doi.org/10.1016/j.tree.2026.10.010
+   The authors argue that hybridisation capture, borrowed from palaeogenomics, is the step needed to recover genome-wide nuclear variation from eDNA and to feed genetic-diversity indicators into biodiversity monitoring.
+   Topics: eDNA & monitoring, Methods | Score: 5 | Tags: #opinion, #methods
+
+
+== Heredity ==
+
+1. Comparing whole-genome sequencing and cost-effective genotyping strategies for estimating homozygosity-by-descent
+   Heredity · Forneris et al.
+   https://doi.org/10.1038/s41437-026-00909-7
+   By down-sampling 132 cattle genomes, the authors show that model-based HBD/inbreeding estimates are reliable from SNP arrays as small as about 6K, from reduced-representation data and from low-coverage WGS.
+   Topics: Inbreeding (ROH/HBD), Methods | Score: 4 | Tags: #methods
+
+
+== Science Advances ==
+
+1. Signals of rapid genetic change in reef coral over time and following mass mortality
+   Science Advances · Quigley et al.
+   https://doi.org/10.1126/sciadv.aeh7301
+   Sixteen years of genetic data (903 colonies) show polygenic allele-frequency shifts in Acropora tenuis after mass bleaching, consistent with rapid adaptation.
+   Topics: Temporal genomics, Adaptive potential | Score: 5 | Tags:
+
+
+== Borderline ==
+
+- Rapid-response genomics informs translocation of endangered northern tidewater goby rescued from the 2025 Palisades Fire, Conservation Genetics, https://doi.org/10.1007/s10592-026-01853-z. Score 4, dropped only by the 20-paper cap: a clear applied case of WGS guiding an emergency translocation.
+- Genetic structure, inbreeding and effective population size in an endangered island cockatoo, following management-led recovery, Conservation Genetics, https://doi.org/10.1007/s10592-026-01854-y. Score 4, cut by the cap: standard SNP diversity/Ne assessment.
+- Extremely low effective population size in a captive-bred population: partial mitigation through management practices, Biodiversity and Conservation, https://doi.org/10.1007/s10531-026-03528-0. Score 4: demographic Ne of the Saimaa salmon captive programme, a companion to the genetic-rescue paper above.
+- The amount of genetic variance required for evolutionary rescue varies among life-history traits in an endangered species, American Naturalist, https://doi.org/10.1086/744948. Same issue: "Taking evolutionary rescue from theory to practice in wild populations" (https://doi.org/10.1086/744946) and "The potential for evolutionary rescue in vertebrates under environmental change" (https://doi.org/10.1086/744949). These look like a themed section, but no abstracts were available yet, so check it.
+- Genomic Insights Into Ancestry and Genetic Structure of Wild Boar in Northern Europe, Evolutionary Applications, https://doi.org/10.1111/eva.70368. Score 4, cut by the cap: domestic introgression and translocation history.
+- Disrupting Evolutionary Allopatry: Anthropogenic Secondary Contact and Introgression in an Endemic Freshwater Fish, Evolutionary Applications, https://doi.org/10.1111/eva.70365. Score 4, cut by the cap: anthropogenic hybridisation via translocations.
+- Population Structure and Genetic Diversity of Gray Wolves in Idaho 25 Years After Reintroduction, Ecology and Evolution, https://doi.org/10.1002/ece3.74694. Score 4, but a loose-fit journal and a routine structure analysis.
+- Extinction risks in deep-sea populations revealed by genomic data and ecological niche modeling, Nature Communications, https://doi.org/10.1038/s41467-026-79098-0. Score 4: genomic Ne combined with niche models for mesopelagic species, outside the group's usual systems.
+- snputils: A High-Performance Python Library for Genetic Variation and Population Structure, Molecular Biology and Evolution, https://doi.org/10.1093/molbev/msag291. Score 3: a useful tool but aimed at human biobank-scale data.
+- Increasing homozygosity is associated with a less open personality, Biology Letters, https://doi.org/10.1098/rsbl.2026.0446. Score 3: ROH in humans, with a weak link to wild inbreeding work.
+- Three new species of Isospora infecting the Song Sparrow Melospiza melodia, Systematic Parasitology, https://doi.org/10.1007/s11230-026-10305-8. Focal species, but excluded under 4.3 as descriptive taxonomy; listed here in case it is wanted.
+- Die Wasseramsel Cinclus cinclus: Eine Überlebenskünstlerin im Wasser und in der Höhe, naturamonta, https://doi.org/10.70787/nm_2026/3_gri. Focal species, but excluded under 4.3 as a short natural-history note (dippers at 2,400 m in Austria).
+- Spanish ibex, deer, rabbits, and other biotic resources in the Alicante Mountains (Spain), Archaeological and Anthropological Sciences, https://doi.org/10.1007/s12520-026-02603-5. Ibex, but zooarchaeology of Magdalenian hunting with no genetic content.
