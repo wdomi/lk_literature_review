@@ -8,7 +8,7 @@ This file is written to be pasted into an AI assistant as a standing instruction
 
 ## 1. Scope in one paragraph
 
-The group works on **evolutionary and population genomics applied to conservation and to wild populations**, with strong secondary interests in (a) theoretical/statistical population genetics, (b) methods and software for genomic and biodiversity data, (c) human and medical genetics as a source of methods and comparative results, and (d) domestication and applied breeding in animals and plants. Study systems are overwhelmingly non-model vertebrates (mammals, birds, amphibians, fish, reptiles), with regular plants, insects and humans.
+The group works on **evolutionary and population genomics applied to conservation and to wild populations**, with strong secondary interests in (a) theoretical/statistical population genetics, (b) methods and software for genomic and biodiversity data, (c) human and medical genetics as a source of methods and comparative results, and (d) domestication and applied breeding in animals and plants. Study systems are overwhelmingly non-model vertebrates, above all **mammals and birds** (ungulates and wild relatives of livestock, carnivores, birds with long-term pedigree studies), then amphibians. Fish count mainly when the question is a core conservation-genetic one (inbreeding, genetic rescue, captive breeding). Plants, invertebrates, corals and other marine taxa are of low interest unless the paper makes a general theoretical or methodological point (see 4.2a, calibrated on the group's November 2026 feedback).
 
 ---
 
@@ -141,6 +141,34 @@ A paper can carry both tags (e.g. own work on ibex). Report priority picks with 
 - Plant science → include for evolution, population genetics, polyploidy, domestication; not for physiology or agronomy alone.
 - Molecular and cell biology → include only when it bears on evolutionary process (e.g. mutation, recombination, gene regulation evolution).
 
+### 4.2a Group preferences (calibrated on the November 2026 feedback)
+
+In November 2026 the group went through all 219 screened papers and kept 89. The pattern below drives the core-theme bonus and the low-interest penalty in 4.4.
+
+**Core themes: almost everything was kept**
+- Inbreeding, inbreeding depression, genetic load, purging, ROH/HBD and their estimation, inbreeding tolerance and avoidance.
+- Bottlenecks, founder events and effects, genetic "recovery" after recolonisation, reintroductions and translocations, Ne in small or captive populations.
+- Genetic rescue, outbreeding depression and evolutionary rescue (theory and practice).
+- Hybridisation of wild species with domestic or feral forms or close relatives (wolf–dog, wild boar–pig, goat–ibex) and hybrid zones in vertebrates.
+- Population-genetic theory: mutation (rates, bias, recurrent mutation), drift, linked selection, fitness landscapes, polygenic versus large-effect adaptation, recombination (human recombination included), ageing theory.
+- Wolves and other large carnivores, ungulates (especially Caprinae, Bovidae and wild relatives of livestock, including sheep and cattle genomics), and birds with long-term individual-based or pedigree data.
+- Immunogenetics (MHC, immune genes) in wild vertebrates.
+- Methods the group would use on its own data: reference bias, inbreeding estimation, structural-variant calling benchmarks, imputation and low-coverage designs, population-genetic software, SFS and copy-number inference.
+- Human genetics when it addresses inbreeding or homozygosity, recombination or complex-trait architecture.
+
+**Low interest: almost everything was dropped**
+- Plants of any kind (population genomics, hybrid zones, crops, breeding, polyploidy, botany journals). Keep a plant paper only if it makes a general theoretical point.
+- Invertebrates, corals, marine invertebrates, microbes and symbionts, unless the paper is general theory.
+- Local adaptation and genotype–environment association studies, genomic offsets, landscape and seascape genomics, and climate-adaptation scans. This applies across taxa, the group's own taxa excepted.
+- Fish population structure, stock and fisheries genetics, and fish local adaptation. Fish conservation-genetics papers (inbreeding, rescue) stay.
+- Stand-alone reference-genome or assembly announcements, unless the organism is a Caprinae or another ungulate relevant to the group.
+- Human ancient DNA and human population history (language spread, Neanderthal ancestry, adaptation to farming).
+- Routine population-structure surveys in Ecology and Evolution, and most short-format Proceedings B and Evolution Letters papers outside the core themes.
+- Biodiversity-monitoring technology (camera traps, video, bioacoustics, eDNA community metabarcoding) and macroevolution or biogeography without a population-genetic angle.
+- Reproductive biotechnology (e.g. sperm cryopreservation), even in focal species.
+
+**Fun and interesting.** A paper outside the group's systems and methods that is still striking (an unusual sampling trick, a charismatic result) may be kept with the `#fun` tag and a modest score. It does not get method or resource points just because the method is new. Example: targeted eDNA tracking finless-porpoise mitochondrial lineages (score 3, `#fun`). The group works with neither eDNA nor cetaceans.
+
 ### 4.3 Hard excludes
 
 - Clinical trials, therapeutics, drug discovery, biomedical case reports.
@@ -162,7 +190,14 @@ Score each candidate 0–6 and report the score (priority picks from 4.0 are sco
 - +1 non-model, wild or threatened organism
 - +1 new method, tool, dataset or resource the group could reuse
 - +1 broad conceptual significance (would be discussed beyond its own subfield)
+- +1 core group theme from 4.2a (e.g. inbreeding, founder effects and genetic recovery, rescue, hybridisation with domestic forms) in a mammal or bird, or core population-genetic theory
+- −1 low-interest category from 4.2a (each category counts once; at most −2 in total)
 - −2 matches a conditional-include category with no genetic/evolutionary/quantitative hook
+- The "+1 method or resource" point applies only when the group could realistically use it on its own systems (mammals, birds, SNP or WGS data). It does not apply to eDNA, metabarcoding or other monitoring methods.
+
+Cap the score at 6. Worked examples from November 2026:
+- "From Founder Events to Genetic Recovery? Three Decades of Wolf Expansion Across the Italian Alps" scores 6: T1 +2, Tier A +1, wild +1, broad +1, core theme +1.
+- The finless-porpoise eDNA paper scores 3 and is tagged `#fun`: T6 +1, Tier A +1, wild +1, no method point.
 
 Report everything scoring ≥ 3; report score 2 items only in a short "borderline" list; drop ≤ 1. Priority picks (4.0) are exempt from this cutoff.
 
@@ -183,12 +218,13 @@ Add every tag that applies; tags do not affect the score. `own work` and `import
 | `#review` | is a review, synthesis or meta-analysis |
 | `#opinion` | is a perspective, opinion, commentary or essay |
 | `#data` | releases a reusable dataset, database, reference genome or genomic resource |
+| `#fun` | is outside the group's systems and methods but striking enough to keep as an interesting read (see 4.2a) |
 
 ---
 
 ## 5. Task prompt for the monthly run
 
-> Using the journal list, topic taxonomy and selection rules in this file, screen the tables of contents of the Tier A journals (and Tier B where relevant) for papers whose **online publication date** falls in `<month, year>` (the issue date does not count). First apply the priority picks in section 4.0: search for the group authors (P1) and the focal species (P2) across all journals, not only Tier A and B. Then apply the hard includes, conditional includes and hard excludes, score each selected paper per section 4.4, and return the results in this format. Start with an "## Important" section listing every priority pick, then the remaining papers grouped by journal:
+> Using the journal list, topic taxonomy and selection rules in this file, screen the tables of contents of the Tier A journals (and Tier B where relevant) for papers whose **online publication date** falls in `<month, year>` (the issue date does not count). First apply the priority picks in section 4.0: search for the group authors (P1) and the focal species (P2) across all journals, not only Tier A and B. Then apply the hard includes, conditional includes, the group preferences in 4.2a and the hard excludes, score each selected paper per section 4.4, and return the results in this format. Start with an "## Important" section listing every priority pick, then the remaining papers grouped by journal:
 >
 > ```
 > <n>. <Full paper title>
@@ -205,7 +241,7 @@ Add every tag that applies; tags do not affect the score. `own work` and `import
 ## 6. Points to check before first use
 
 1. **Journal list drift.** Some journals appear only in the early years (BMC Genetics, BMC Evolutionary Biology — both since renamed/merged; Horticulture Research; American Journal of Botany, which is frequent until ~2022 and rare after). Confirm whether these are still wanted, or whether they lapsed only because of who was covering them.
-2. **Deliberately broad journals.** Nature, Science, PNAS, Current Biology and PLOS ONE entries include off-topic "for fun" picks (religion, diet and mortality, carbon budgets). I have treated those as not part of the profile. Say if you want a "general interest" slot kept.
+2. **Deliberately broad journals.** Nature, Science, PNAS, Current Biology and PLOS ONE entries include off-topic "for fun" picks (religion, diet and mortality, carbon budgets). I have treated those as not part of the profile. *Resolved (Dec 2026): yes. Keep such papers sparingly with the `#fun` tag (4.2a).*
 3. **Preprints.** bioRxiv appears a handful of times. Currently Tier B with a preprint flag — tell me to drop or promote it.
-4. **Taxonomic balance.** Mammals, birds, amphibians and fish dominate; insects, plants and marine invertebrates are thinner. If that reflects who was writing rather than the group's interests, the T-list should be rebalanced.
+4. **Taxonomic balance.** Mammals, birds, amphibians and fish dominate; insects, plants and marine invertebrates are thinner. *Resolved (Dec 2026): the November 2026 feedback confirmed that the focus is on mammals and birds, and that plants, invertebrates and marine taxa are of low interest (4.2a).*
 5. **The abstract/summary line.** Later reviews include a one- or two-sentence plain summary per paper; earlier ones only keyword tags. The task prompt above asks for the summary style, which is the current practice.

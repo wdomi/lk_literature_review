@@ -39,7 +39,9 @@ Method:
    Cinclus cinclus). Confirm author identity by affiliation when the name is ambiguous.
 3. Rank the remaining records by the topic keywords in section 3, screen titles, then read
    abstracts (Europe PMC / PubMed / Crossref) for every plausible candidate and score them per 4.4.
-4. Keep every priority pick plus EVERY other paper scoring >= 3 (>= 4 for Ecology and Evolution,
+4. Apply the group preferences in section 4.2a (core themes get +1, low-interest categories
+   get -1; striking off-topic papers may be kept with the #fun tag).
+   Keep every priority pick plus EVERY other paper scoring >= 3 (>= 4 for Ecology and Evolution,
    PLOS ONE, Scientific Reports). Do NOT cap the number of papers. Put score-2 and near-miss
    papers in a short Borderline list.
 5. Check that every DOI resolves.

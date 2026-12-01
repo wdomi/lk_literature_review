@@ -1,8 +1,8 @@
 LITERATURE SCREENING - NOVEMBER 2026
 
-Online publication dates 2026-11-01 to 2026-11-30. Screened following selection-rules.md (sections 4.0–4.5, format of section 5). No cap on the number of papers: every paper scoring 3 or more is listed, except in Ecology and Evolution, PLOS ONE and Scientific Reports, which need a score of 4 or more (section 2). Within each journal, entries are sorted by score.
+Online publication dates 2026-11-01 to 2026-11-30. This is the group's final list: 89 papers (8 priority picks and 81 others) chosen from the 219 screened papers. The 130 papers the group dropped are listed in reviews/2026-11-dropped.md, and the pattern behind the choices is now written into selection-rules.md (section 4.2a). Within each journal, entries are sorted by score.
 
-Method. All Tier A journals plus the Tier B journals were pulled from Crossref by ISSN and online date: 3,821 records, with 3,283 left after removing errata and clearly off-scope items. Records were ranked by the section 3 keywords, then about 500 titles were screened by hand and abstracts for about 190 candidates were read from Crossref, OpenAlex and Europe PMC. Priority picks were searched across all journals and preprints in Europe PMC, PubMed, OpenAlex and Crossref (author and species queries), and author identity was checked against affiliation. In total there are 9 priority picks and 203 other papers (156 scoring 4 or more, 47 scoring 3).
+Method. All Tier A journals plus the Tier B journals were pulled from Crossref by ISSN and online date: 3,821 records, with 3,283 left after removing errata and clearly off-scope items. Records were ranked by the section 3 keywords, then about 500 titles were screened by hand and abstracts for about 190 candidates were read from Crossref, OpenAlex and Europe PMC. Priority picks were searched across all journals and preprints in Europe PMC, PubMed, OpenAlex and Crossref (author and species queries), and author identity was checked against affiliation. The screen originally listed 9 priority picks and 203 other papers. The group then reviewed them on a checklist.
 Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, AJHG, Biological Conservation, Cell, Science Advances) register no online date in Crossref, so their records were taken by Crossref creation date. Papers whose online date fell in October or earlier were excluded even if their issue date is in November (Annual Reviews items from August, a TREE opinion from August, Current Biology papers on yak X and Euhadra chirality). Theoretical Population Biology returned no November records. Many Wiley and Nature-group records carry no abstract in Crossref, so their pre-ranking was on title only. American Naturalist papers without a published abstract are marked as based on the title. Purely biomedical, clinical, cell- and molecular-biology papers (e.g. most of Nature Communications, Science Advances, Bioinformatics and PLOS Computational Biology) were left out under section 4.3. doi.org could not be reached from the session, so DOIs were checked against Crossref registration instead. No paper by Lukas Keller, Iris Biebach or Alice Brambilla had an online date in November. The Galápagos tree-finch supergene paper in Nature Communications went online on 11 October, so it belongs to the October screen.
 
 
@@ -26,37 +26,31 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    GPS tracking of captive-born Nubian ibex after release shows stable home ranges of 54–175 km², repeated use of familiar areas and selection for rugged terrain.
    Topics: Conservation (reintroduction) | Score: 3 | Tags: important species, #ibex
 
-4. Species-Specific Differences in Post-Thaw Sperm Quality Following Cryopreservation with Two Extenders in Arabian Oryx (Oryx leucoryx) and Nubian Ibex (Capra nubiana)
-   Veterinary Sciences · Al-Ghadi et al.
-   https://doi.org/10.3390/vetsci13121294
-   Compares post-thaw sperm quality under two extenders in Nubian ibex and Arabian oryx for ex situ genetic resource banking. Only a stub abstract was available.
-   Topics: Conservation (ex situ) | Score: 3 | Tags: important species, #ibex
-
-5. Old goats: wise goats—allonursing in 3 caprine species
+4. Old goats: wise goats—allonursing in 3 caprine species
    Journal of Mammalogy · Gloneková et al.
    https://doi.org/10.1093/jmammal/gyag090
    The first records of allonursing in Siberian ibex, markhor and West Caucasian tur in zoos support the milk-evacuation and parenting hypotheses, not kin selection.
    Topics: Life history & behaviour | Score: 2 | Tags: important species, #ibex
 
-6. Host and anatomical filters prevent microbiome convergence in avian scavengers
+5. Host and anatomical filters prevent microbiome convergence in avian scavengers
    PNAS · Margalida et al.
    https://doi.org/10.1073/pnas.2626358123
    Across 155 birds from all four European vultures (including bearded vulture) and red kite, host species explains more microbiome variation than body site, so shared carrion exposure does not homogenise their bacteria.
    Topics: Host–pathogen & disease | Score: 3 | Tags: important species
 
-7. Seeing danger? Visual constraints and collision risk in the Bearded Vulture Gypaetus barbatus
+6. Seeing danger? Visual constraints and collision risk in the Bearded Vulture Gypaetus barbatus
    bioRxiv (preprint) · Potier et al.
    https://doi.org/10.64898/2026.11.03.763928
    Bearded vultures have no frontal blind spot and high acuity but very low contrast sensitivity, which likely drives their collisions with power lines and similar structures and points to high-contrast markers as mitigation.
    Topics: Conservation, Global change responses | Score: 2 | Tags: important species
 
-8. Spatial scale and site fidelity shape the correlation between blood and feather mercury in a riverine bird
+7. Spatial scale and site fidelity shape the correlation between blood and feather mercury in a riverine bird
    EcoEvoRxiv (preprint) · Hinninger et al.
    https://doi.org/10.32942/x2840g
    In 199 white-throated dippers on eight French rivers, blood and feather mercury correlate strongly among rivers but hardly within them, and correlate more strongly in site-faithful birds. This matters for choosing the tissue in contaminant monitoring.
    Topics: Biodiversity monitoring | Score: 3 | Tags: important species
 
-9. The fats and the furious: An aggressive interaction and season alter circulating medium and long chain fatty acids in a wild songbird
+8. The fats and the furious: An aggressive interaction and season alter circulating medium and long chain fatty acids in a wild songbird
    Research Square (preprint) · Plumier et al.
    https://doi.org/10.21203/rs.3.rs-11698764/v1
    In wild male song sparrows, season dominates plasma fatty-acid profiles, and a 10-min simulated territorial intrusion lowers total fatty acids and raises vulnerability to lipid peroxidation.
@@ -77,251 +71,107 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    A common-garden study shows that urban–forest differences in túngara frog calls and morphology are partly heritable.
    Topics: Urban evolution, Sexual selection | Score: 4 | Tags: #amphibians
 
-3. Genomic signatures of reproductive isolation are decoupled from floral divergence in a long-standing hybrid zone
-   Evolution · Stone et al.
-   https://doi.org/10.1093/evolut/qpag199
-   In an 85-year-old Penstemon hybrid zone, genomic barriers to gene flow are decoupled from the divergent floral syndromes thought to maintain the species.
-   Topics: Hybrid zones, Speciation | Score: 4 | Tags: #plants
-
-4. Rivers as evolutionary and ecological racetracks: spatial sorting as a potent force in riverine systems
+3. Rivers as evolutionary and ecological racetracks: spatial sorting as a potent force in riverine systems
    Evolution · Brand et al.
    https://doi.org/10.1093/evolut/qpag203
    The authors argue that spatial sorting of dispersive phenotypes, not only local adaptation, is a potent evolutionary force in directional river networks.
    Topics: Dispersal evolution, Theory | Score: 4 | Tags: #opinion
 
-5. Parasite impairment of host mobility favours reduced virulence
+4. Parasite impairment of host mobility favours reduced virulence
    Evolution · Rodrigues et al.
    https://doi.org/10.1093/evolut/qpag204
    Models show that parasites which impair host mobility are selected for lower virulence in spatially structured populations.
    Topics: Virulence evolution, Theory | Score: 3 | Tags: 
 
-6. Host resistance and pathogen aggressiveness vary along an elevation gradient in a wild plant-pathogen interaction
-   Evolution · Rechsteiner et al.
-   https://doi.org/10.1093/evolut/qpag202
-   Host resistance and pathogen aggressiveness both vary along an elevation gradient in a wild plant–pathogen system.
-   Topics: Host–pathogen coevolution | Score: 3 | Tags: #plants
-
 
 == Molecular Ecology ==
 
-1. Targeted eDNA Detects Spatial Patterns of Mitochondrial Lineages Across Hydrological Seasons in the Yangtze Finless Porpoise
-   Molecular Ecology · Zhao et al.
-   https://doi.org/10.1111/mec.70665
-   Targeted eDNA resolves seasonal spatial patterns of mitochondrial lineages in the Yangtze finless porpoise without invasive sampling.
-   Topics: eDNA, Genetic monitoring | Score: 5 | Tags: #methods
-
-2. From Founder Events to Genetic Recovery? Three Decades of Wolf Expansion Across the Italian Alps
+1. From Founder Events to Genetic Recovery? Three Decades of Wolf Expansion Across the Italian Alps
    Molecular Ecology · Rolle et al.
    https://doi.org/10.1111/mec.70639
-   Twenty-seven years of non-invasive monitoring of 1,584 Alpine wolves show persistent west–east differentiation from two founder events and connectivity-dependent trends in Ne during recolonisation.
-   Topics: Conservation genomics, Population structure & gene flow | Score: 4 | Tags: 
+   Twenty-seven years of non-invasive monitoring of 1,584 Alpine wolves show persistent west–east differentiation from two founder events and connectivity-dependent trends in Ne during recolonisation. Founder effects and genetic recovery are core group themes.
+   Topics: Conservation genomics, Population structure & gene flow | Score: 6 | Tags: 
 
-3. Demographic and Selection Inference in Inversion‐Rich Genomes
+2. Demographic and Selection Inference in Inversion‐Rich Genomes
    Molecular Ecology · Zieliński et al.
    https://doi.org/10.1111/mec.70687
    Polymorphic inversions create long haplotypes and elevated LD that can mimic demographic events or selection, so standard population-genomic scans and demographic inference can be biased in inversion-rich genomes.
    Topics: Demographic inference, Chromosome biology | Score: 4 | Tags: #methods
 
-4. Chromosome Evolution in Amniote Vertebrates: A Comprehensive Atlas of Karyotypic Diversity From Ancestral States to Rapid Turnover
+3. Chromosome Evolution in Amniote Vertebrates: A Comprehensive Atlas of Karyotypic Diversity From Ancestral States to Rapid Turnover
    Molecular Ecology · Knytl et al.
    https://doi.org/10.1111/mec.70608
    This atlas of karyotypes across reptiles, birds and mammals contrasts long-term karyotypic stasis with bursts of rapid chromosomal turnover.
    Topics: Chromosome evolution | Score: 4 | Tags: #data, #review
 
-5. Comparative Phylogeography and Genetic Diversity Between Mainland and Island Populations of Common Ground Doves ( Columbina passerina ) and Their Parasitic Lice
+4. Comparative Phylogeography and Genetic Diversity Between Mainland and Island Populations of Common Ground Doves ( Columbina passerina ) and Their Parasitic Lice
    Molecular Ecology · Brewer et al.
    https://doi.org/10.1111/mec.70658
    Island ground doves and their two lice ecomorphs show contrasting phylogeography and diversity loss compared with the mainland.
    Topics: Phylogeography, Host–parasite | Score: 4 | Tags: 
 
-6. Relationships Among MHC Diversity, Parasites and Secondary Sexual Colouration
-   Molecular Ecology · Love et al.
-   https://doi.org/10.1111/mec.70619
-   Guppy MHC diversity, parasite load and sexual colouration are linked, consistent with MHC-based honest signalling.
-   Topics: Immunogenetics, Sexual selection | Score: 4 | Tags: 
-
-7. Dating the Colonisation and Source of Adaptive Genetic Variation in the Iago Sparrow ( Passer iagoensis )
-   Molecular Ecology · Cerca et al.
-   https://doi.org/10.1111/mec.70587
-   Dating colonisation and allele ages in the Cabo Verde Iago sparrow shows that adaptive variation was largely carried in from the mainland source as standing variation.
-   Topics: Island adaptation, Demographic history | Score: 4 | Tags: 
-
-8. Natural History Insights Decode the Genomic and Sensory Architecture of Niche Expansion in the Papilio xuthus
-   Molecular Ecology · Wu et al.
-   https://doi.org/10.1111/mec.70672
-   A chromosome-level genome and 117 resequenced butterflies identify cold- and drought-tolerance loci behind the swallowtail's niche expansion into temperate farmland.
-   Topics: Local adaptation, Genomic resources | Score: 4 | Tags: #data
-
-9. Cross‐Palaearctic Population Connectivity in a Migratory Shorebird, the Common Redshank ( Tringa totanus ), Defies High Site Fidelity
-   Molecular Ecology · Tan et al.
-   https://doi.org/10.1111/mec.70623
-   23,000 SNPs across 220 redshanks show surprising cross-Palaearctic connectivity despite strong breeding-site fidelity.
-   Topics: Gene flow, Population structure | Score: 4 | Tags: 
-
-10. Effects on Genetic Architecture From Mountain Pine Beetle Mortality in Lodgepole Pine
-   Molecular Ecology · Peery et al.
-   https://doi.org/10.1111/mec.70653
-   Lodgepole pines surviving the mountain pine beetle epidemic differ genetically from killed trees, showing a selection event in a wild tree population.
-   Topics: Natural selection, Genetic architecture | Score: 4 | Tags: #plants
-
-11. Evidence for Local Adaptation Associated With Temperature Despite Weak Latitudinal Structure in a Temperate Seagrass
-   Molecular Ecology · Whale et al.
-   https://doi.org/10.1111/mec.70625
-   A temperate seagrass shows temperature-associated local adaptation despite weak latitudinal genetic structure, which is relevant for restoration sourcing.
-   Topics: Local adaptation, Restoration | Score: 4 | Tags: #plants
-
-12. Climate‐Associated Adaptive Divergence of MHC Class I Gene in an Ungulate Species, Gazella subgutturosa , From an Extreme Inland‐Island Habitat
+5. Climate‐Associated Adaptive Divergence of MHC Class I Gene in an Ungulate Species, Gazella subgutturosa , From an Extreme Inland‐Island Habitat
    Molecular Ecology · Li et al.
    https://doi.org/10.1111/mec.70663
    Goitered gazelles in an extreme desert 'inland island' show climate-associated adaptive divergence at MHC class I.
    Topics: Immunogenetics, Local adaptation | Score: 4 | Tags: 
 
-13. Genomic Divergence and Variation in Developmental Plasticity Across Inselberg Populations of a Tropical Frog
+6. Genomic Divergence and Variation in Developmental Plasticity Across Inselberg Populations of a Tropical Frog
    Molecular Ecology · Delgadillo‐Méndez et al.
    https://doi.org/10.1111/mec.70621
    Inselberg populations of a tropical frog show genomic divergence alongside population-specific developmental plasticity.
    Topics: Population genomics, Plasticity | Score: 4 | Tags: #amphibians
 
-14. Evidence of Putative Mitonuclear Incompatibilities in the Bullock's and Baltimore Oriole Hybrid Zone
+7. Evidence of Putative Mitonuclear Incompatibilities in the Bullock's and Baltimore Oriole Hybrid Zone
    Molecular Ecology · Goch et al.
    https://doi.org/10.1111/mec.70654
    Bullock's × Baltimore oriole hybrids show mitonuclear discordance consistent with incompatibilities.
    Topics: Hybrid zones, Mitonuclear incompatibility | Score: 4 | Tags: 
 
-15. Contrasting Patterns of Seascape Genetics in Acropora cf. tenuis and Their Symbiotic Algae
-   Molecular Ecology · Bos et al.
-   https://doi.org/10.1111/mec.70669
-   Acropora corals and their algal symbionts show contrasting seascape genetic structure, so the partners do not co-disperse.
-   Topics: Seascape genetics, Connectivity | Score: 4 | Tags: 
-
-16. Quantifying and Comparing Diel Dynamics of Fish Communities Using eDNA Metabarcoding
-   Molecular Ecology · Ota et al.
-   https://doi.org/10.1111/mec.70613
-   Hourly eDNA metabarcoding reveals diel dynamics of coastal fish communities.
-   Topics: eDNA, Biomonitoring | Score: 4 | Tags: #methods
-
-17. Do Co‐Occurring Species Share Common Drivers of Connectivity? Insights From a Multi‐Species Landscape Genetic Analysis of Alpine Ecosystems
-   Molecular Ecology · Sarmiento‐Cabello et al.
-   https://doi.org/10.1111/mec.70677
-   Multi-species landscape genetics on an alpine oceanic island shows co-occurring species do not share common drivers of connectivity.
-   Topics: Landscape genetics, Connectivity | Score: 4 | Tags: 
-
-18. Migration Load, Competition and Metabolic Trade‐Offs Shape Spatial Divergence Through Eco‐Evolutionary Dynamics
-   Molecular Ecology · Ekkers et al.
-   https://doi.org/10.1111/mec.70656
-   Experimental evolution shows migration load, competition and metabolic trade-offs jointly shaping spatial divergence.
-   Topics: Eco-evolutionary dynamics, Gene flow | Score: 4 | Tags: 
-
-19. Natural pH Gradients Uncover Genomic and Transcriptomic Bases of Ocean Acidification Adaptation in the Marine Calcifier Paracentrotus lividus
-   Molecular Ecology · Fernández‐Vilert et al.
-   https://doi.org/10.1111/mec.70679
-   Sea urchins at natural CO2 vents show genomic and transcriptomic signatures of adaptation to ocean acidification.
-   Topics: Local adaptation, Global change | Score: 4 | Tags: 
-
-20. SNPs in Copy Number Variants Play a Key Role in Local Adaptation to Climate in Lotus ( Nelumbo nucifera )
-   Molecular Ecology · Shi et al.
-   https://doi.org/10.1111/mec.70655
-   SNPs within copy-number variants contribute disproportionately to climate adaptation in wild sacred lotus.
-   Topics: Local adaptation, Structural variants | Score: 4 | Tags: #plants
-
-21. Demographic Recovery Masks Matrilineal Lineage Compression in the Chinese Alligator
+8. Demographic Recovery Masks Matrilineal Lineage Compression in the Chinese Alligator
    Molecular Ecology · Liu et al.
    https://doi.org/10.1111/mec.70610
    Despite numerical recovery, captive-bred Chinese alligators carry mostly two mitochondrial haplotypes, so recovery masks matrilineal lineage loss.
    Topics: Captive breeding, Genetic diversity | Score: 4 | Tags: 
 
-22. Evidence for Transmission Ratio Distortion at Major Histocompatibility Complex in a Sexually Monogamous Seabird
+9. Evidence for Transmission Ratio Distortion at Major Histocompatibility Complex in a Sexually Monogamous Seabird
    Molecular Ecology · Drack et al.
    https://doi.org/10.1111/mec.70683
    Transmission ratio distortion at MHC-IIB is found in black-legged kittiwakes, which suggests gametic selection on immune genes.
    Topics: Immunogenetics, Selection | Score: 4 | Tags: 
 
-23. Life Cycle Complexity Shapes Parasite Sharing Amongst Migratory and Resident Hosts
-   Molecular Ecology · Nichols et al.
-   https://doi.org/10.1111/mec.70657
-   Parasite life-cycle complexity determines how much parasite sharing occurs between migratory and resident birds.
-   Topics: Host–parasite | Score: 3 | Tags: 
-
-24. Conserved Transcriptomic Heat Stress Response Signatures in Coral Recruits From Crosses of Thermally Distinct Broodstock
-   Molecular Ecology · Edmunds et al.
-   https://doi.org/10.1111/mec.70622
-   Coral recruits from crosses of thermally distinct broodstock share a conserved transcriptomic heat-stress response.
-   Topics: Assisted evolution, Transcriptomics | Score: 3 | Tags: 
-
-25. Parallel Modifications Across Multiple Biological Levels Induced by Urban Environments in a Freshwater Fish
-   Molecular Ecology · Yang et al.
-   https://doi.org/10.1111/mec.70675
-   Urban populations of a freshwater fish show parallel changes across genomic, phenotypic and other biological levels.
-   Topics: Urban evolution | Score: 3 | Tags: 
+10. Targeted eDNA Detects Spatial Patterns of Mitochondrial Lineages Across Hydrological Seasons in the Yangtze Finless Porpoise
+   Molecular Ecology · Zhao et al.
+   https://doi.org/10.1111/mec.70665
+   Targeted eDNA resolves seasonal spatial patterns of mitochondrial lineages in the Yangtze finless porpoise without invasive sampling. Kept as an interesting read: the group works with neither eDNA nor cetaceans.
+   Topics: eDNA, Genetic monitoring | Score: 3 | Tags: #fun
 
 
 == Molecular Ecology Resources ==
 
-1. Breath to Genome: Whole Genome Sequencing of Large Whales From Blow Sampling
-   Molecular Ecology Resources · O'Mahony et al.
-   https://doi.org/10.1111/1755-0998.70219
-   Drone-collected blow from humpback whales yields nuclear and mitochondrial whole genomes of population-genomic quality, offering a non-invasive alternative to biopsy darting.
-   Topics: Methods, Genetic monitoring | Score: 5 | Tags: #methods
-
-2. A Universal Target‐Enrichment Probe Set for Cycads (Cycadales) Enables Standardised Phylogenomic and Population‐Genomic Analyses
-   Molecular Ecology Resources · Clugston et al.
-   https://doi.org/10.1111/1755-0998.70244
-   Cycad629 is a universal target-capture probe set for all cycads, enabling standardised phylogenomic and population-genomic work on this threatened lineage.
-   Topics: Methods, Conservation genomics | Score: 5 | Tags: #methods, #plants
-
-3. Universal Hyb‐Seq Kits Perform Well Below the Species Level and Allow Cost‐Effective Upscaling in Herbarium Genomics
-   Molecular Ecology Resources · Woudstra et al.
-   https://doi.org/10.1111/1755-0998.70238
-   The off-the-shelf Angiosperms353 kit captures enough variation for population-level work, enabling cheap upscaling of herbarium genomics.
-   Topics: Methods, Museum genomics | Score: 5 | Tags: #methods, #plants
-
-4. To Meet Its Potential as an Integrative Discipline, Macrogenetics Must Embrace the Genomic Era
+1. To Meet Its Potential as an Integrative Discipline, Macrogenetics Must Embrace the Genomic Era
    Molecular Ecology Resources · Pelletier et al.
    https://doi.org/10.1111/1755-0998.70235
    Organellar sequences give a biased picture of intraspecific diversity, so the authors argue that macrogenetics must move to genome-wide data and explicit demographic processes.
    Topics: Macrogenetics, Methods | Score: 4 | Tags: #opinion
 
-5. Genomic Signatures of Streamlining and Adaptation in Paedocypris : Insights Into the Evolution of the Smallest Vertebrate
-   Molecular Ecology Resources · Lau et al.
-   https://doi.org/10.1111/1755-0998.70237
-   Reference genomes of the world's smallest vertebrates (Paedocypris) reveal genomic streamlining associated with miniaturisation.
-   Topics: Genomic resources, Genome evolution | Score: 4 | Tags: #data
-
-6. An Improved Method for Quantifying Diet Composition and Diversity From Metabarcoding Data
+2. An Improved Method for Quantifying Diet Composition and Diversity From Metabarcoding Data
    Molecular Ecology Resources · Jarrett et al.
    https://doi.org/10.1111/1755-0998.70241
    An occupancy-model approach corrects faecal metabarcoding diet estimates for imperfect detection.
    Topics: Methods, Metabarcoding | Score: 4 | Tags: #methods
 
-7. Transductive Learning From a Transformer Foundation Model Improves the Taxonomic Classification of eDNA Metabarcodes
+3. Transductive Learning From a Transformer Foundation Model Improves the Taxonomic Classification of eDNA Metabarcodes
    Molecular Ecology Resources · Bettinger et al.
    https://doi.org/10.1111/1755-0998.70204
    Transductive learning with a transformer foundation model improves taxonomic assignment of eDNA reads from taxa missing in reference databases.
    Topics: eDNA, Machine learning | Score: 4 | Tags: #methods
 
-8. Secrets From the Shelf: Museomics Unlocks Molecular Data From Historical Type Specimens of Octocorals
+4. Secrets From the Shelf: Museomics Unlocks Molecular Data From Historical Type Specimens of Octocorals
    Molecular Ecology Resources · McFadden et al.
    https://doi.org/10.1111/1755-0998.70236
    Museomics recovers molecular data from historical octocoral type specimens to anchor names to genetic lineages.
    Topics: Museum genomics, Methods | Score: 4 | Tags: #methods
-
-9. Non‐Linear Epigenetic Aging Clocks: A Case Study in Atlantic Halibut ( Hippoglossus hippoglossus )
-   Molecular Ecology Resources · Weise et al.
-   https://doi.org/10.1111/1755-0998.70224
-   Non-linear epigenetic clocks give accurate age estimates for Atlantic halibut for stock assessment.
-   Topics: Epigenetic clocks, Methods | Score: 4 | Tags: #methods
-
-10. A Museum‐Curated, Voucher‐Backed 12S Barcode Reference Library for Fishes of the Ecuadorian Amazon
-   Molecular Ecology Resources · Hessels et al.
-   https://doi.org/10.1111/1755-0998.70220
-   This voucher-backed 12S reference library supports eDNA work on Ecuadorian Amazon fishes.
-   Topics: eDNA reference database | Score: 3 | Tags: #data
-
-11. DNA Barcoding of Terrestrial Mammals From Brazil and French Guiana: A Large‐Scale Voucher‐Based Reference Database
-   Molecular Ecology Resources · Weksler et al.
-   https://doi.org/10.1111/1755-0998.70243
-   This large voucher-based DNA barcode database covers mammals of Brazil and French Guiana.
-   Topics: Barcode reference database | Score: 3 | Tags: #data
 
 
 == Heredity ==
@@ -332,68 +182,20 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    By down-sampling 132 cattle genomes, the authors show that model-based HBD/inbreeding estimates are reliable from SNP arrays as small as about 6K, from reduced-representation data and from low-coverage WGS.
    Topics: Inbreeding (ROH/HBD), Methods | Score: 4 | Tags: #methods
 
-2. Population genomic differentiation and demographic history across an elevational gradient in an endemic bromeliad of the Atlantic Forest mountains
-   Heredity · Cacossi et al.
-   https://doi.org/10.1038/s41437-026-00903-z
-   Population genomics of an endemic Atlantic Forest bromeliad shows divergence and contrasting demographic histories along an elevation gradient.
-   Topics: Population genomics, Demographic history | Score: 4 | Tags: #plants
-
-3. Three decades of genomic change in FHB resistance: haplotype frequency trajectories in Northern plains wheat (1992–2024)
-   Heredity · Tehseen et al.
-   https://doi.org/10.1038/s41437-026-00907-9
-   Thirty-three years of breeding-nursery data trace haplotype frequency trajectories underlying improved Fusarium head blight resistance in wheat.
-   Topics: Temporal genomics, Breeding | Score: 4 | Tags: #plants
-
-4. Extreme meiotic recombination in the ant Pogonomyrmex californicus is associated with genetic diversity and GC-biased sequence evolution
-   Heredity · Errbii et al.
-   https://doi.org/10.1038/s41437-026-00901-1
-   A high-density linkage map of a harvester ant reveals extreme recombination rates linked to higher diversity and GC-biased sequence evolution.
-   Topics: Recombination landscape | Score: 4 | Tags: 
-
-5. Population genomic evidence of northern and southern subspecies of western Pacific abalones around Japanese archipelago
-   Heredity · Hirase et al.
-   https://doi.org/10.1038/s41437-026-00895-w
-   Population genomics confirms adaptive northern and southern subspecies of western Pacific abalone around Japan.
-   Topics: Population genomics, Local adaptation | Score: 4 | Tags: 
-
-6. Look-ahead genomic mating optimizes the trade-off between genetic gain and inbreeding in family-based aquaculture breeding programs
+2. Look-ahead genomic mating optimizes the trade-off between genetic gain and inbreeding in family-based aquaculture breeding programs
    Heredity · Kang et al.
    https://doi.org/10.1038/s41437-026-00900-2
    Look-ahead genomic mating balances genetic gain against inbreeding over a chosen breeding horizon in aquaculture.
    Topics: Inbreeding management, Breeding | Score: 4 | Tags: #methods
 
-7. Genetic frontiers of Himalayan treeline: how climate shapes evolutionary potential in alpine species, Betula utilis
-   Heredity · Sharma et al.
-   https://doi.org/10.1038/s41437-026-00904-y
-   Landscape genomics of Himalayan birch at the treeline links climate to adaptive variation and evolutionary potential.
-   Topics: Landscape genomics, Adaptive potential | Score: 4 | Tags: #plants
-
-8. Genome-wide analysis reveals altitude-associated divergence in a colour-polymorphic insect
-   Heredity · Topalan et al.
-   https://doi.org/10.1038/s41437-026-00899-6
-   Genome-wide data reveal altitude-associated divergence underlying a male colour polymorphism in a montane bush cricket despite gene flow.
-   Topics: Local adaptation, Gene flow | Score: 4 | Tags: 
-
 
 == Journal of Heredity ==
 
-1. A chromosome-level genome of the king penguin ( Aptenodytes patagonicus ): a resource for linking genotype to fitness in a long-lived vertebrate
-   Journal of Heredity · Paris et al.
-   https://doi.org/10.1093/jhered/esag089
-   This haplotype-resolved, chromosome-level king penguin genome is built to link genotype to fitness in a long-term field study.
-   Topics: Genomic resources | Score: 5 | Tags: #data
-
-2. Population genetics of white-tailed deer ( Odocoileus virginianus ) across the United States based on mitochondrial DNA control region sequences
+1. Population genetics of white-tailed deer ( Odocoileus virginianus ) across the United States based on mitochondrial DNA control region sequences
    Journal of Heredity · Li et al.
    https://doi.org/10.1093/jhered/esag093
    Range-wide mtDNA shows the imprint of historical translocations and post-harvest recovery on present-day structure in white-tailed deer.
    Topics: Population structure, Translocation history | Score: 4 | Tags: 
-
-3. Contrasting selective regimes at seasonal-timing loci across the introduced range of the European corn borer
-   Journal of Heredity · Kunerth et al.
-   https://doi.org/10.1093/jhered/esag091
-   Pool-seq across the introduced range of the European corn borer shows contrasting selection at seasonal-timing loci as populations adjust phenology.
-   Topics: Local adaptation, Introduced species | Score: 4 | Tags: 
 
 
 == Genetics ==
@@ -410,43 +212,25 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    The 'single mutation frequency spectrum' separates recurrent mutation from demography, allowing correct analysis of rare-allele frequency spectra in very large samples.
    Topics: Population genetic theory, Mutation | Score: 4 | Tags: #methods
 
-3. Differential selection between sexes and the evolution of recombination in haplodiploids
-   Genetics · Patel et al.
-   https://doi.org/10.1093/genetics/iyag316
-   Models show that sex-differential selection can favour the very high recombination rates of haplodiploid social insects.
-   Topics: Recombination evolution, Theory | Score: 4 | Tags: 
-
-4. Multispecies mixtures: an individual-centered quantitative genetic framework for complex plant neighborhoods
-   Genetics · Salas et al.
-   https://doi.org/10.1093/genetics/iyag319
-   An individual-centred quantitative-genetic framework uses indirect genetic effects to predict good neighbours in crop species mixtures.
-   Topics: Quantitative genetics, Methods | Score: 4 | Tags: #plants, #methods
-
-5. Gfa2bin enables graph-based GWAS by converting genome graphs to pan-genomic genotypes
-   Genetics · Vorbrugg et al.
-   https://doi.org/10.1093/genetics/iyag327
-   Gfa2bin converts pangenome graphs into genotypes so that graph-based structural variants can be used in GWAS.
-   Topics: Methods, Pangenomics | Score: 4 | Tags: #methods
-
-6. Inferring the history of gene copy number evolution
+3. Inferring the history of gene copy number evolution
    Genetics · Otto et al.
    https://doi.org/10.1093/genetics/iyag312
    A method infers and dates gene-duplication history from present-day copy-number distributions.
    Topics: Methods, Genome evolution | Score: 4 | Tags: #methods
 
-7. Mutation-biased adaptation: The Yampolsky-Stoltzfus model revisited
+4. Mutation-biased adaptation: The Yampolsky-Stoltzfus model revisited
    Genetics · Park et al.
    https://doi.org/10.1093/genetics/iyag346
    This is an analytical treatment of the Yampolsky–Stoltzfus model of how mutation bias steers adaptation.
    Topics: Mutation bias, Theory | Score: 4 | Tags: 
 
-8. Evolution as fitness landscape navigation: concepts, measures, and emerging questions
+5. Evolution as fitness landscape navigation: concepts, measures, and emerging questions
    Genetics · Srivastava et al.
    https://doi.org/10.1093/genetics/iyag287
    This review covers the theory of how populations navigate fitness landscapes, with harmonised terminology.
    Topics: Fitness landscapes, Theory | Score: 4 | Tags: #review
 
-9. Spectral landscape theory for genetic load
+6. Spectral landscape theory for genetic load
    Genetics · Altenberg
    https://doi.org/10.1093/genetics/iyag284
    Spectral landscape theory extends Haldane–Muller genetic-load results to strong mutation and strong selection.
@@ -455,53 +239,23 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
 
 == G3 ==
 
-1. Chromosome-level assembly and population-scale genomics in an intensively monitored wild bird, the Seychelles warbler
-   G3 · Lee et al.
-   https://doi.org/10.1093/g3journal/jkag307
-   This genomic toolkit for a bottlenecked, long-term study population combines a 31-chromosome reference with imputed whole genomes for 1,935 individuals linked to a genomic pedigree and 30 years of phenotypes.
-   Topics: Genomic resources, Conservation genomics | Score: 5 | Tags: #data
-
-2. The joint impact of deleterious mutations, dominance, and gene flow on linked neutral variation in structured populations
+1. The joint impact of deleterious mutations, dominance, and gene flow on linked neutral variation in structured populations
    G3 · Lesturgie et al.
    https://doi.org/10.1093/g3journal/jkag316
    Simulations of isolation-with-migration models show that background selection and associative overdominance from deleterious mutations distort the diversity and differentiation statistics used for demographic inference in structured populations.
    Topics: Linked selection, Demographic inference | Score: 4 | Tags: 
 
-3. From long-term progeny trials to genomic selection: empirical prediction and simulation-guided redesign of Scots pine breeding in Germany
-   G3 · Degen et al.
-   https://doi.org/10.1093/g3journal/jkag310
-   Old Scots pine progeny trials, combined with SNPs, parentage auditing and forward simulation, are used to redesign a genomic-selection breeding programme.
-   Topics: Breeding, Genomic selection | Score: 4 | Tags: #plants
-
-4. Three annotated tiger beetle genomes (Coleoptera, Adephaga, Carabidae, Cicindelinae)
-   G3 · Ramirez et al.
-   https://doi.org/10.1093/g3journal/jkag308
-   These are three annotated reference genomes for tiger beetles, a group used in conservation and evolutionary studies.
-   Topics: Genomic resources | Score: 4 | Tags: #data
-
-5. The First Chromosome-Scale, Haplotype-Resolved Genome Assembly of a Commercially Important Flatfish, Summer Flounder ( Paralichthys dentatus )
-   G3 · Harned et al.
-   https://doi.org/10.1093/g3journal/jkag321
-   This is the first chromosome-scale, haplotype-resolved genome of the summer flounder, intended for fisheries genomics.
-   Topics: Genomic resources | Score: 4 | Tags: #data
-
-6. Evaluating Adaptive Sampling Performance for Low-Diversity Whole-Genome Sequencing Using a Binary Vertebrate-Bacteria Symbiosis
+2. Evaluating Adaptive Sampling Performance for Low-Diversity Whole-Genome Sequencing Using a Binary Vertebrate-Bacteria Symbiosis
    G3 · Dautle et al.
    https://doi.org/10.1093/g3journal/jkag330
    This study evaluates Nanopore adaptive sampling for enriching low-abundance genomes in host-dominated samples.
    Topics: Methods, Sequencing | Score: 3 | Tags: #methods
 
-7. Emergence of epistatic fitness landscapes from parallel adaptive walks in breeding network metapopulations
+3. Emergence of epistatic fitness landscapes from parallel adaptive walks in breeding network metapopulations
    G3 · Monyak et al.
    https://doi.org/10.1093/g3journal/jkag306
    Simulated breeding-network metapopulations develop epistatic fitness landscapes through parallel adaptive walks.
    Topics: Fitness landscapes, Breeding | Score: 3 | Tags: #plants
-
-8. Two Genomes, One Metabolome: Mitonuclear Incompatibility Remodels Developmental Metabolism and Fitness in Drosophila
-   G3 · Singh et al.
-   https://doi.org/10.1093/g3journal/jkag311
-   Mitonuclear incompatibility remodels developmental metabolism and lowers fitness in Drosophila hybrids.
-   Topics: Mitonuclear incompatibility | Score: 3 | Tags: 
 
 
 == Genome Biology and Evolution ==
@@ -512,12 +266,6 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    A range-wide survey of immune genes beyond the MHC in tigers finds population-specific diversity and loss in small isolated populations.
    Topics: Immunogenetics, Conservation genomics | Score: 4 | Tags: 
 
-2. Comparison of Long-read Assembly and Population Genomics Reveals Patterns of Genetic Diversity Among Y Chromosomes in Hops ( Humulus lupulus L.)
-   Genome Biology and Evolution · Appiah-Kubi et al.
-   https://doi.org/10.1093/gbe/evag238
-   Long-read assemblies and population genomics characterise diversity among degenerated Y chromosomes in hop.
-   Topics: Sex chromosomes, Genomic resources | Score: 3 | Tags: #plants
-
 
 == Molecular Biology and Evolution ==
 
@@ -527,41 +275,17 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    A literature survey shows that mapping to a single, often heterospecific, reference distorts population-genetic, phylogenetic, structural-variant and expression inference. It gives practical mitigation guidance for biodiversity genomics.
    Topics: Methods, Population genomics | Score: 5 | Tags: #review, #methods
 
-2. A rarefaction approach to identify local introgression in a three population tree
-   Molecular Biology and Evolution · Smith et al.
-   https://doi.org/10.1093/molbev/msag280
-   A rarefaction extension of Patterson's D localises introgressed regions in three-population trees.
-   Topics: Methods, Introgression | Score: 4 | Tags: #methods
-
-3. snputils: A High-Performance Python Library for Genetic Variation and Population Structure
+2. snputils: A High-Performance Python Library for Genetic Variation and Population Structure
    Molecular Biology and Evolution · Bonet et al.
    https://doi.org/10.1093/molbev/msag291
    snputils is a fast Python library unifying genotype, ancestry, IBD and phenotype handling with standard population-genetic statistics for biobank-scale data.
    Topics: Methods, Population structure | Score: 3 | Tags: #methods
 
-4. Leaving X: How scale insects repeatedly evolved alternatives to chromosomal sex determination
+3. Leaving X: How scale insects repeatedly evolved alternatives to chromosomal sex determination
    Molecular Biology and Evolution · Mongue et al.
    https://doi.org/10.1093/molbev/msag275
    Scale insects repeatedly evolved alternatives to chromosomal sex determination.
    Topics: Sex determination, Genome evolution | Score: 3 | Tags: 
-
-
-== Genome Research ==
-
-1. Exploring and visualizing complex pangenome graphs with PanAbyss
-   Genome Research · Graziani et al.
-   https://doi.org/10.1101/gr.281800.125
-   PanAbyss is a tool to explore and visualise complex pangenome graphs, including structural variants.
-   Topics: Methods, Pangenomics | Score: 4 | Tags: #methods
-
-
-== PLOS Genetics ==
-
-1. Species-rich and genomically diverse: Comparative genomics reveals how fusions, fissions, and sex chromosomes have shaped beetle evolution
-   PLOS Genetics · Tally et al.
-   https://doi.org/10.1371/journal.pgen.1012371
-   Across 190 chromosome-level beetle genomes, ancestral linkage groups are largely retained, but fusions, fissions and sex-chromosome turnover shaped beetle evolution.
-   Topics: Chromosome evolution, Sex chromosomes | Score: 4 | Tags: 
 
 
 == PLOS Biology ==
@@ -587,64 +311,16 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
 
 == eLife ==
 
-1. Large inversions in Lake Malawi cichlids are associated with habitat, lineage, and sex determination
-   eLife · Kumar et al.
-   https://doi.org/10.7554/elife.104923
-   Long reads identify six large inversions in Lake Malawi cichlids associated with habitat, lineage and sex determination.
-   Topics: Inversions, Adaptive radiation | Score: 4 | Tags: 
-
-2. Male chickadees with better spatial cognition sire more extra-pair young
+1. Male chickadees with better spatial cognition sire more extra-pair young
    eLife · Branch et al.
    https://doi.org/10.7554/elife.110905
    Male chickadees with better spatial cognition sire more extra-pair young, consistent with good-genes benefits.
    Topics: Sexual selection, Parentage | Score: 4 | Tags: 
 
-3. Life-history trade-offs explain local adaptation in Arabidopsis thaliana
-   eLife · Brachi et al.
-   https://doi.org/10.7554/elife.107477
-   Multi-year common gardens with 200 Swedish Arabidopsis accessions show that local adaptation arises through life-history trade-offs between survival and fecundity.
-   Topics: Local adaptation, Life history | Score: 4 | Tags: #plants
-
 
 == PNAS ==
 
-1. Maize genetic diversity is largely unstructured by human ethnolinguistic diversity in its center of origin
-   PNAS · Snodgrass et al.
-   https://doi.org/10.1073/pnas.2603915123
-   In maize's centre of origin, genetic diversity is barely structured by the ethnolinguistic identity of the farmers who grow it, despite strong human-mediated dispersal.
-   Topics: Domestication, Population structure | Score: 4 | Tags: #plants
-
-2. Interploidy massively increases meiotic crossovers in pericentromeric recombination deserts
-   PNAS · Maillet et al.
-   https://doi.org/10.1073/pnas.2616611123
-   Brassica allotriploid hybrids show massively increased crossovers, even in normally recombination-free pericentromeric regions.
-   Topics: Recombination, Polyploidy | Score: 4 | Tags: #plants
-
-3. Unsupervised Bayesian neural networks enable inference of complex epidemiological and macroevolutionary processes
-   PNAS · Marino et al.
-   https://doi.org/10.1073/pnas.2603996123
-   Unsupervised Bayesian neural networks let birth–death models learn flexible covariate effects on speciation, extinction and transmission rates.
-   Topics: Methods, Macroevolution | Score: 4 | Tags: #methods
-
-4. Recurrent hybridization between highly divergent paramecium species
-   PNAS · Bénitière et al.
-   https://doi.org/10.1073/pnas.2611799123
-   Recurrent hybridisation occurs between highly divergent Paramecium species, showing that gene flow can persist long after speciation.
-   Topics: Hybridisation, Speciation | Score: 4 | Tags: 
-
-5. Environmental forcing, individual repeatability, and mother–daughter resemblance shape the phenology of a long-lived seabird
-   PNAS · Bolumar Roda et al.
-   https://doi.org/10.1073/pnas.2533000123
-   In a long-lived seabird, breeding phenology reflects environmental cues, individual repeatability and mother–daughter resemblance.
-   Topics: Phenology, Quantitative genetics | Score: 4 | Tags: 
-
-6. Transoceanic dispersals and island extinctions shape global snipe and woodcock diversity
-   PNAS · Zhao et al.
-   https://doi.org/10.1073/pnas.2530196123
-   Transoceanic dispersals and island extinctions shaped global snipe and woodcock diversity.
-   Topics: Biogeography, Extinction | Score: 3 | Tags: 
-
-7. Biological stochasticity increases the evolutionary limit of lifespan
+1. Biological stochasticity increases the evolutionary limit of lifespan
    PNAS · Aubier et al.
    https://doi.org/10.1073/pnas.2605276123
    Stochastic timing of mutation expression raises the evolutionary limit of lifespan under mutation accumulation.
@@ -653,25 +329,7 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
 
 == Nature ==
 
-1. Structural and regulatory evolution across the genus Hordeum
-   Nature · Feng et al.
-   https://doi.org/10.1038/s41586-026-11332-7
-   Chromosome-scale genomes of all diploid Hordeum species reveal extensive inversions, structural variation and regulatory evolution across barley and its wild relatives.
-   Topics: Comparative genomics, Crop wild relatives | Score: 4 | Tags: #plants, #data
-
-2. Severe drought and warming increase the extinction risk of cacti
-   Nature · Pillet et al.
-   https://doi.org/10.1038/s41586-026-11265-1
-   Severe drought and warming substantially raise projected extinction risk across cacti.
-   Topics: Extinction risk, Climate change | Score: 4 | Tags: #plants
-
-3. Tracing the spread of Celtic languages using ancient genomics
-   Nature · McColl et al.
-   https://doi.org/10.1038/s41586-026-11198-9
-   Genomes of 4,587 ancient Europeans test models of the spread of Celtic languages against demographic history.
-   Topics: Ancient DNA, Human population history | Score: 3 | Tags: 
-
-4. Rare-variant genetic architecture of height in over 1.4 million individuals
+1. Rare-variant genetic architecture of height in over 1.4 million individuals
    Nature · Kosmicki et al.
    https://doi.org/10.1038/s41586-026-11345-2
    Rare protein-altering variants in 1.4 million people reveal the rare-variant architecture of height.
@@ -686,13 +344,7 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    Twelve years of data on 443 wild female Asian elephants show accumulating demographic turnover fracturing social networks into smaller, isolated communities.
    Topics: Social structure, Demography | Score: 4 | Tags: 
 
-2. Limited genomic predictability of complex trait evolution despite genotype-phenotype stability
-   Science · Smiley-Rhodes et al.
-   https://doi.org/10.1126/science.aee0342
-   Drosophila evolving in field mesocosms show that genomic prediction of pigmentation evolution performs poorly despite stable genotype–phenotype maps.
-   Topics: Polygenic adaptation, Genomic prediction | Score: 4 | Tags: 
-
-3. Integrating established and emerging tools to assess wildlife condition from the ground, up
+2. Integrating established and emerging tools to assess wildlife condition from the ground, up
    Science · Shero et al.
    https://doi.org/10.1126/science.aed3374
    This review integrates field physiology with remote technologies such as drones to assess wildlife body condition at scale.
@@ -701,50 +353,17 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
 
 == Nature Communications ==
 
-1. Extinction risks in deep-sea populations revealed by genomic data and ecological niche modeling
-   Nature Communications · Peres et al.
-   https://doi.org/10.1038/s41467-026-79098-0
-   Genomic Ne combined with niche models for five mesopelagic fishes and invertebrates in the Gulf of Mexico, with samples from 2011 to 2023, flags declining populations and future habitat loss in the deep sea.
-   Topics: Extinction risk, Conservation genomics | Score: 4 | Tags: 
-
-2. PrinTE: a forward simulation framework for studying the role of transposable elements in genome expansion and contraction
-   Nature Communications · Benson et al.
-   https://doi.org/10.1038/s41467-026-78884-0
-   PrinTE is a forward simulator of whole genomes with customisable transposon dynamics, for inferring the history of genome expansion and contraction.
-   Topics: Methods, Simulation | Score: 4 | Tags: #methods
-
-3. Anyone can be the best depending on how structural variant callers are evaluated
+1. Anyone can be the best depending on how structural variant callers are evaluated
    Nature Communications · Denti et al.
    https://doi.org/10.1038/s41467-026-79601-7
    A benchmark shows that rankings of long-read structural-variant callers flip depending on evaluation choices, and proposes consistent standards.
    Topics: Methods, Structural variants | Score: 4 | Tags: #methods
 
-4. Sex differences in the genetic basis of human recombination within 190,000 parent-child pairs
+2. Sex differences in the genetic basis of human recombination within 190,000 parent-child pairs
    Nature Communications · Krätschmer et al.
    https://doi.org/10.1038/s41467-026-78871-5
    Analysis of 190,000 parent–child pairs identifies 58 loci affecting recombination rate and location, with strong sex differences.
    Topics: Recombination, Human genetics | Score: 4 | Tags: 
-
-
-== Science Advances ==
-
-1. Signals of rapid genetic change in reef coral over time and following mass mortality
-   Science Advances · Quigley et al.
-   https://doi.org/10.1126/sciadv.aeh7301
-   Sixteen years of genetic data (903 colonies) show polygenic allele-frequency shifts in Acropora tenuis after mass bleaching, consistent with rapid adaptation.
-   Topics: Temporal genomics, Adaptive potential | Score: 5 | Tags: 
-
-2. Tracing Neanderthal ancestry patterns through successive population expansions in Europe
-   Science Advances · Tsoupas et al.
-   https://doi.org/10.1126/sciadv.aeg6161
-   Models of two successive human expansions explain how the southeast-to-northwest gradient of Neanderthal ancestry formed and persisted in Europe.
-   Topics: Introgression, Human evolution | Score: 4 | Tags: 
-
-3. Explainable AI identifies recombination and chromatin environment as key predictors of subgenome evolution in maize and Brassica
-   Science Advances · Schuster et al.
-   https://doi.org/10.1126/sciadv.aee9459
-   Explainable machine learning finds recombination and chromatin environment to be the key predictors of biased subgenome fractionation after polyploidy.
-   Topics: Polyploidy, Recombination | Score: 3 | Tags: #plants
 
 
 == Nature Ecology & Evolution ==
@@ -755,12 +374,6 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    This is the first causal lethal variant found in a wild population: a recessive loss-of-function allele causing fatal organ mineralisation in reintroduced Swiss lynx, traced to one bottlenecked source population.
    Topics: Conservation genomics, Genetic load | Score: 5 | Tags: 
 
-2. Genomic signatures of recent human adaptation to the foraging-to-farming transition
-   Nature Ecology & Evolution · Chak et al.
-   https://doi.org/10.1038/s41559-026-03227-7
-   High-coverage genomes from 1,092 hunter-gatherers and farmers reveal selection signatures tied to the transition to farming.
-   Topics: Human evolution, Selection | Score: 4 | Tags: 
-
 
 == Nature Genetics ==
 
@@ -769,12 +382,6 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    https://doi.org/10.1038/s41588-026-02825-2
    SheepGTEx maps genetic regulatory effects across 51 tissues in a multibreed sheep cohort.
    Topics: Genomic resources, Gene regulation | Score: 4 | Tags: #data
-
-2. High-quality pig pan-genome resources illuminate centromere evolution and enhance genotype–phenotype mapping
-   Nature Genetics · Feng et al.
-   https://doi.org/10.1038/s41588-026-02829-y
-   A pig pan-genome of three T2T and 16 high-quality assemblies illuminates centromere evolution and improves genotype–phenotype mapping.
-   Topics: Pangenomics, Domestication | Score: 4 | Tags: #data
 
 
 == Nature Reviews Genetics ==
@@ -809,54 +416,6 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    Of all 147 bird and mammal species that fell below 50 wild individuals since 1950, most that received targeted conservation recovered, so small-population effects rarely make extinction inevitable.
    Topics: Conservation genetics, Extinction risk | Score: 5 | Tags: 
 
-2. Insecticide resistance evolution and assisted gene flow interact to shape the evolution of plasticity
-   Proceedings of the Royal Society B · Prileson et al.
-   https://doi.org/10.1098/rspb.2026.2085
-   In field-evolved Drosophila, insecticide adaptation and assisted gene flow together shaped how fast plasticity evolved.
-   Topics: Assisted gene flow, Plasticity | Score: 4 | Tags: 
-
-3. Role of aridity in shaping adaptive genomic divergence and population connectivity in a southern African rodent
-   Proceedings of the Royal Society B · Keilani et al.
-   https://doi.org/10.1098/rspb.2026.1628
-   Genomes of 230 striped mice across an aridity gradient show adaptive divergence and reduced connectivity driven by aridity.
-   Topics: Local adaptation, Landscape genomics | Score: 4 | Tags: 
-
-4. Genomic mechanisms underlying Bombay duck's rapid population surge
-   Proceedings of the Royal Society B · Kang et al.
-   https://doi.org/10.1098/rspb.2026.1106
-   Genome assembly and population genomics link the recent population boom of Bombay duck to specific genomic changes and demographic expansion.
-   Topics: Population genomics, Demography | Score: 4 | Tags: 
-
-5. Incomplete isolation across a major life-history divide: genomic and geographic clines at an oviparous–viviparous lizard hybrid zone
-   Proceedings of the Royal Society B · Hunter et al.
-   https://doi.org/10.1098/rspb.2026.1433
-   A hybrid zone between oviparous and viviparous common lizards shows wide clines and incomplete isolation despite the profound life-history difference.
-   Topics: Hybrid zones, Reproductive isolation | Score: 4 | Tags: 
-
-6. Genetic basis of latitudinal adaptation in Chinook salmon
-   Proceedings of the Royal Society B · Rolland et al.
-   https://doi.org/10.1098/rspb.2026.1146
-   137 Chinook salmon genomes along the Pacific coast identify the genetic basis of latitudinal adaptation.
-   Topics: Local adaptation | Score: 4 | Tags: 
-
-7. Negative frequency-dependent selection through pollen export (not seed set) maintains equal morph ratios of mirror-image flowers
-   Proceedings of the Royal Society B · McCarren et al.
-   https://doi.org/10.1098/rspb.2026.1184
-   Models and experiments show negative frequency-dependent selection via pollen export maintains equal morph ratios of mirror-image flowers.
-   Topics: Frequency-dependent selection, Mating systems | Score: 4 | Tags: #plants
-
-8. High prevalence of a honeybee-associated virus in wild bees in protected areas across Europe
-   Proceedings of the Royal Society B · Morrison et al.
-   https://doi.org/10.1098/rspb.2026.2165
-   A honeybee-associated virus is highly prevalent in wild bees in protected areas across Europe.
-   Topics: Wildlife disease, Spillover | Score: 3 | Tags: 
-
-9. Shared traits underlie prehistoric bird extinctions on continents and islands
-   Proceedings of the Royal Society B · Lemoine et al.
-   https://doi.org/10.1098/rspb.2026.2299
-   Shared traits (large size, flightlessness) predict prehistoric bird extinctions on both continents and islands.
-   Topics: Extinction | Score: 3 | Tags: 
-
 
 == Biology Letters ==
 
@@ -865,12 +424,6 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    https://doi.org/10.1098/rsbl.2026.0446
    In about 7,800 genotyped people, higher genome-wide homozygosity (ROH, F) is associated with lower openness, agreeableness and conscientiousness.
    Topics: Inbreeding (ROH), Human genetics | Score: 3 | Tags: 
-
-2. Reconstructing traits, not restoring lineages: the biological limits of de-extinction
-   Biology Letters · Davinack et al.
-   https://doi.org/10.1098/rsbl.2026.0315
-   The author argues that de-extinction reconstructs selected traits but cannot restore extinct lineages.
-   Topics: Ancient DNA, Conservation | Score: 3 | Tags: #opinion
 
 
 == Journal of Animal Ecology ==
@@ -881,28 +434,10 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    Two decades of lifetime fitness data with genomic inbreeding in an endangered wren show no inbreeding effect on first-year survival but cumulative, sex-specific inbreeding depression across later life stages.
    Topics: Inbreeding depression, Life history | Score: 5 | Tags: 
 
-2. Immediate challenges and costs of elevational shifts in mountain lizards evaluated through reciprocal translocation
-   Journal of Animal Ecology · Zhao et al.
-   https://doi.org/10.1111/1365-2656.70399
-   Reciprocal translocations of mountain lizards quantify the immediate costs of elevational shifts.
-   Topics: Climate change responses, Translocation | Score: 3 | Tags: 
-
 
 == Evolution Letters ==
 
-1. Local adaptation of Drosophila melanogaster populations arises from a complex genomic architecture with climatic variables having the highest impact
-   Evolution Letters · Bogaerts-Márquez et al.
-   https://doi.org/10.1093/evlett/qrag044
-   Local adaptation in natural Drosophila populations arises from a complex, mainly climate-driven genomic architecture.
-   Topics: Local adaptation | Score: 3 | Tags: 
-
-2. Female advantage in gynodioecious plants: the overlooked role of seed quality
-   Evolution Letters · Wang et al.
-   https://doi.org/10.1093/evlett/qrag045
-   Seed quality, not only quantity, underlies female advantage in gynodioecious plants.
-   Topics: Mating systems | Score: 3 | Tags: #plants
-
-3. Unsolved mysteries about the evolution of sex chromosome regulation
+1. Unsolved mysteries about the evolution of sex chromosome regulation
    Evolution Letters · Mank et al.
    https://doi.org/10.1093/evlett/qrag043
    This perspective sets out open questions on dosage compensation and the regulation of sex chromosomes.
@@ -911,92 +446,32 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
 
 == Journal of Evolutionary Biology ==
 
-1. Marginal populations are evolutionarily heterogeneous: genetic signatures of population marginality in four European conifers
-   Journal of Evolutionary Biology · Guadaño-Peyrot et al.
-   https://doi.org/10.1093/jeb/voag121
-   Across 230 populations of four European conifers, marginality (climatic, geographic, demographic) has species-specific and heterogeneous effects on genetic diversity, so 'marginal' is not a single genetic category.
-   Topics: Population genetics, Range margins | Score: 4 | Tags: #plants
-
-2. Out of the cradle: secondary expansion from a source lake is associated with loss of morphological distinctiveness in endemic Kamchatkan charrs ( Salvelinus )
-   Journal of Evolutionary Biology · Esin et al.
-   https://doi.org/10.1093/jeb/voag132
-   Endemic charr lineages that dispersed out of Lake Kronotskoe lost their morphological distinctiveness in neighbouring basins.
-   Topics: Adaptive radiation, Gene flow | Score: 4 | Tags: 
-
-3. Evolution at range margins: Moving beyond the “evolutionary paradox” of range limits
+1. Evolution at range margins: Moving beyond the “evolutionary paradox” of range limits
    Journal of Evolutionary Biology · Lyu et al.
    https://doi.org/10.1093/jeb/voag122
    This perspective goes beyond the 'evolutionary paradox' of range limits, linking gene flow, drift and adaptation at range margins.
    Topics: Range margins, Theory | Score: 4 | Tags: #opinion
 
-4. Early acting components of courtship contribute to prezygotic reproductive isolation between closely related Chorthippus grasshopper species
-   Journal of Evolutionary Biology · Neumeister et al.
-   https://doi.org/10.1093/jeb/voag126
-   Early-acting courtship behaviours contribute most to prezygotic isolation between Chorthippus grasshoppers.
-   Topics: Reproductive isolation | Score: 3 | Tags: 
-
 
 == Evolutionary Applications ==
 
-1. Genomic Forecasts of Maladaptation in Lycaeides Butterflies
-   Evolutionary Applications · Goodwin et al.
-   https://doi.org/10.1111/eva.70367
-   This study tests genomic offsets for past, present and future climates against demographic parameters inferred from genomic data, assessing how well offsets actually predict maladaptation.
-   Topics: Local adaptation, Global change responses | Score: 5 | Tags: 
-
-2. Testing Genomic Offset With Common Gardens in Genetically Structured Black Spruce ( Picea mariana )
-   Evolutionary Applications · Fijarczyk et al.
-   https://doi.org/10.1111/eva.70336
-   Common gardens validate genomic offsets in genetically structured black spruce, with caveats about population structure.
-   Topics: Genomic offset, Local adaptation | Score: 5 | Tags: #plants
-
-3. Assessing the Potential for Genetic Rescue in Critically Endangered Saimaa Salmon: Early Viability and Genomic Outcomes via First Backcrossing
+1. Assessing the Potential for Genetic Rescue in Critically Endangered Saimaa Salmon: Early Viability and Genomic Outcomes via First Backcrossing
    Evolutionary Applications · Janhunen et al.
    https://doi.org/10.1111/eva.70349
    First-generation backcrosses of bottlenecked Saimaa salmon with Baltic salmon survived better as fry than purebreds, supporting cautious genetic rescue.
    Topics: Genetic rescue, Hybridisation | Score: 4 | Tags: 
 
-4. Genomic Insights Into Ancestry and Genetic Structure of Wild Boar in Northern Europe
+2. Genomic Insights Into Ancestry and Genetic Structure of Wild Boar in Northern Europe
    Evolutionary Applications · Mysterud et al.
    https://doi.org/10.1111/eva.70368
    Whole-genome data on 101 northern European wild boar, set against 1,000 European, Asian and domestic genomes, separate natural colonisation via Russia from origins in escaped farm stock, with domestic introgression.
    Topics: Population structure, Hybridisation with domestics | Score: 4 | Tags: 
 
-5. Disrupting Evolutionary Allopatry: Anthropogenic Secondary Contact and Introgression in an Endemic Freshwater Fish ( Squalidus multimaculatus )
-   Evolutionary Applications · Kim et al.
-   https://doi.org/10.1111/eva.70365
-   ddRAD data on 360 fish show that human translocations brought long-isolated Squalidus lineages into secondary contact, causing introgression across Korean rivers.
-   Topics: Anthropogenic hybridisation, Population structure | Score: 4 | Tags: 
-
-6. Cities as Evolutionary Islands: Colonization of Isolated Urban Habitats Promotes Immunogenetic Differentiation in a Common Waterbird
+3. Cities as Evolutionary Islands: Colonization of Isolated Urban Habitats Promotes Immunogenetic Differentiation in a Common Waterbird
    Evolutionary Applications · Minias et al.
    https://doi.org/10.1111/eva.70363
    Urban colonisation of Eurasian coots produced immunogenetic (MHC, TLR) differentiation, partly beyond what drift alone explains.
    Topics: Urban evolution, Immunogenetics | Score: 4 | Tags: 
-
-7. Adaptive Genomic Variation Across Sub‐Alpine Climates in a Keystone Forest Tree: Implications for Seed Sourcing for Restoration in a Changing Climate
-   Evolutionary Applications · Whale et al.
-   https://doi.org/10.1111/eva.70339
-   Adaptive genomic variation across sub-alpine climates in a keystone Australian tree is used to guide climate-adjusted seed sourcing for restoration.
-   Topics: Local adaptation, Restoration | Score: 4 | Tags: #plants
-
-8. New Genomic Resources for an Invasive Mite Pest Expand the Known Diversity of Pesticide Resistance Mechanisms and Guide Development of KASP Diagnostic Markers
-   Evolutionary Applications · Thia et al.
-   https://doi.org/10.1111/eva.70344
-   A chromosome-level genome and data from 190 populations of an invasive mite reveal diverse pesticide-resistance mechanisms and yield diagnostic KASP markers.
-   Topics: Genomic resources, Rapid adaptation | Score: 4 | Tags: #data
-
-9. Climate‐Associated Genetic Variation in Native and Introduced Populations of Eustenopus villosus , a Biological Control Agent for Yellow Starthistle
-   Evolutionary Applications · Barker et al.
-   https://doi.org/10.1111/eva.70341
-   A biocontrol weevil shows climate-associated genomic variation in both native and introduced ranges, which suggests rapid adaptation after introduction.
-   Topics: Local adaptation, Introduced species | Score: 4 | Tags: 
-
-10. Eco‐Evolutionary Dynamics of Anadromous Alewife Restoration in a Whole‐Ecosystem Experiment
-   Evolutionary Applications · Reid et al.
-   https://doi.org/10.1111/eva.70350
-   Restoring anadromous alewives to a lake with a long-isolated landlocked population triggered measurable eco-evolutionary change.
-   Topics: Restoration, Eco-evolutionary dynamics | Score: 4 | Tags: 
 
 
 == Conservation Biology ==
@@ -1007,13 +482,7 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    This framework, backed by genetic simulations, manages isolated predator-free safe havens as a metapopulation along environmental gradients, with planned gene flow to keep adaptive capacity.
    Topics: Conservation genetics, Gene flow management | Score: 4 | Tags: 
 
-2. Integrating fish biology, population genomics, and fishery policies for informed management of interjurisdictional multispecies fisheries
-   Conservation Biology · Gangal et al.
-   https://doi.org/10.1111/cobi.70425
-   Population genomics of several coastal fish species is combined with policy analysis to align fisheries management with genetically distinct stocks across jurisdictions.
-   Topics: Management units, Population genomics | Score: 4 | Tags: 
-
-3. Correlates of extinction risk dynamics of mammals
+2. Correlates of extinction risk dynamics of mammals
    Conservation Biology · Fornarini et al.
    https://doi.org/10.1111/cobi.70419
    Trait, threat and ecological correlates of change in extinction-risk category are modelled for over 4,000 mammals.
@@ -1034,59 +503,17 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    Simple population-genetic and demographic models show that genetic rescue can still succeed when outbreeding depression occurs, provided recombination and selection purge the incompatibilities. Evidence of outbreeding depression alone should not veto augmentation.
    Topics: Genetic rescue, Population genetic theory | Score: 4 | Tags: 
 
-3. Rapid-response genomics informs translocation of endangered northern tidewater goby rescued from the 2025 Palisades Fire
-   Conservation Genetics · Abrecht et al.
-   https://doi.org/10.1007/s10592-026-01853-z
-   Resequencing of endangered tidewater gobies after the 2025 Palisades Fire identified the closest, best-suited lagoon for translocating 760 rescued fish, a model of rapid-response conservation genomics.
-   Topics: Conservation genomics, Translocation | Score: 4 | Tags: 
-
-4. Genetic structure, inbreeding and effective population size in an endangered island cockatoo, following management-led recovery
-   Conservation Genetics · Mooney et al.
-   https://doi.org/10.1007/s10592-026-01854-y
-   A SNP survey of the Kangaroo Island glossy black-cockatoo after management-led recovery finds low inbreeding, weak flock structure and a small Ne.
-   Topics: Conservation genomics, Inbreeding | Score: 4 | Tags: 
-
-5. Low prevalence of wolf-dog hybrids in the Iberian Peninsula
+3. Low prevalence of wolf-dog hybrids in the Iberian Peninsula
    Conservation Genetics · Salado et al.
    https://doi.org/10.1007/s10592-026-01850-2
    A large genomic dataset shows that recent wolf–dog hybrids are rare in Iberia, despite extensive overlap with dogs.
    Topics: Anthropogenic hybridisation | Score: 4 | Tags: 
 
-6. Staying with the pack: connectivity constraints in an isolated wolf subpopulation
+4. Staying with the pack: connectivity constraints in an isolated wolf subpopulation
    Conservation Genetics · Lino et al.
    https://doi.org/10.1007/s10592-026-01851-1
    Landscape genetics identifies the barriers that limit connectivity in the isolated, endangered Iberian wolf subpopulation south of the Douro.
    Topics: Connectivity, Conservation genetics | Score: 4 | Tags: 
-
-7. Conservation implications for endangered Euhadra murayamai, restricted to a large-scale limestone cliff: insights from genome-wide SNPs and morphological analyses
-   Conservation Genetics · Ito et al.
-   https://doi.org/10.1007/s10592-026-01855-x
-   ddRAD SNPs and morphology define conservation units for an endangered land snail restricted to one limestone cliff.
-   Topics: Conservation units, Species delimitation | Score: 4 | Tags: 
-
-8. Range-wide genomics reveals deep divergence in peripheral populations of the streamside salamander (Ambystoma barbouri)
-   Conservation Genetics · Thompson et al.
-   https://doi.org/10.1007/s10592-026-01849-9
-   Range-wide genomics shows deep divergence in isolated peripheral populations of the streamside salamander, which deserve separate conservation status.
-   Topics: Conservation units, Population genomics | Score: 4 | Tags: #amphibians
-
-
-== Animal Conservation ==
-
-1. Reproductive Skew in an Endangered Parrot Population Driven by Multi‐Year Monopolisation of Nest Site Clusters
-   Animal Conservation · Gautschi et al.
-   https://doi.org/10.1111/acv.70109
-   A few pairs monopolising nest-site clusters for years produce extreme reproductive skew in an endangered parrot, lowering effective size.
-   Topics: Reproductive skew, Conservation | Score: 3 | Tags: 
-
-
-== Biodiversity and Conservation ==
-
-1. Extremely low effective population size in a captive-bred population: partial mitigation through management practices
-   Biodiversity and Conservation · Lamarins et al.
-   https://doi.org/10.1007/s10531-026-03528-0
-   Fifty-five years of demographic data from the Saimaa salmon captive programme show an extremely low Ne, which management practices only partly mitigate.
-   Topics: Effective population size, Captive breeding | Score: 4 | Tags: 
 
 
 == Methods in Ecology and Evolution ==
@@ -1097,30 +524,6 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    deepSTRAPP is an R package testing when, through time, traits and ranges were associated with diversification rates.
    Topics: Methods, Macroevolution | Score: 4 | Tags: #methods
 
-2. Individual natal assignment in highly migratory species: The genomic baseline and its application in loggerhead turtles
-   Methods in Ecology and Evolution · Luna‐Ortiz et al.
-   https://doi.org/10.1111/2041-210x.70453
-   A 2bRAD genomic baseline allows assignment of individual loggerhead turtles from mixed aggregates to their natal rookery.
-   Topics: Methods, Conservation genomics | Score: 4 | Tags: #methods
-
-3. An integrated population model to incorporate spatio‐temporal heterogeneity in demographic rates
-   Methods in Ecology and Evolution · Ketwaroo et al.
-   https://doi.org/10.1111/2041-210x.70454
-   An integrated population model accounts for spatio-temporal heterogeneity in demographic rates.
-   Topics: Demographic modelling | Score: 3 | Tags: #methods
-
-4. Towards 24/7 behavioural monitoring: Automated real‐time surveillance of animal behaviour from continuous video streams
-   Methods in Ecology and Evolution · Chen et al.
-   https://doi.org/10.1111/2041-210x.70441
-   A system for automated, real-time behavioural monitoring from continuous video streams.
-   Topics: Monitoring technology | Score: 3 | Tags: #methods
-
-5. ct: An R package for camera trap data management and multi‐method ecological analysis
-   Methods in Ecology and Evolution · Gandaho et al.
-   https://doi.org/10.1111/2041-210x.70444
-   ct is an R package covering camera-trap data management and multiple analysis methods.
-   Topics: Camera traps, Software | Score: 3 | Tags: #methods
-
 
 == Ecology and Evolution ==
 
@@ -1130,100 +533,16 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    A SNP and microhaplotype panel on 393 Idaho wolves finds two genetic clusters and maintained diversity 25 years after reintroduction.
    Topics: Reintroduction genetics, Population structure | Score: 4 | Tags: 
 
-2. Genomic Diversity and Population Structure of Tibetan Antelopes Sampled From the Selincuo Region
-   Ecology and Evolution · Gao et al.
-   https://doi.org/10.1002/ece3.74598
-   Genome-wide SNPs show ROH dominated by short and medium segments, moderate inbreeding and Ne estimates for Tibetan antelope in the Selincuo reserve.
-   Topics: Conservation genomics, Inbreeding | Score: 4 | Tags: 
-
-3. Contrasting Spatial Genomic Structure in Two Widespread Grassland Species Across Norway Supports Species‐Specific Seed Sourcing
-   Ecology and Evolution · Gizaw et al.
-   https://doi.org/10.1002/ece3.74474
-   Two co-occurring grassland plants show contrasting genomic structure across Norway, so administrative seed zones should be replaced by species-specific seed sourcing.
-   Topics: Population genomics, Restoration | Score: 4 | Tags: #plants
-
-4. Genetic Structure, Cytonuclear Discordance and Cryptic Biodiversity in the Rare Hawaiian Plants Schiedea stellarioides and Schiedea spergulina
-   Ecology and Evolution · Nepokroeff et al.
-   https://doi.org/10.1002/ece3.74639
-   Genetic data reveal cytonuclear discordance and cryptic lineages in two rare Hawaiian Schiedea, with implications for conservation units.
-   Topics: Hybridisation, Conservation units | Score: 4 | Tags: #plants
-
-5. Population Genetics of Small Hive Beetles in Their Native Range Indicates High Gene Flow and Male‐Biased Dispersal
-   Ecology and Evolution · Muturi et al.
-   https://doi.org/10.1002/ece3.74668
-   Population genetics of small hive beetles in their native range shows high gene flow and male-biased dispersal, which matters for understanding invasion success.
-   Topics: Gene flow, Invasive species | Score: 4 | Tags: 
-
-6. High‐Resolution Insights Into Genetic Diversity and Population Structure of Raja clavata Across the Northeast Atlantic and Mediterranean Sea
-   Ecology and Evolution · Staeudle et al.
-   https://doi.org/10.1002/ece3.74528
-   Genome-wide SNPs in thornback ray reveal Atlantic–Mediterranean structure relevant to defining stocks of a fished skate.
-   Topics: Population structure, Management units | Score: 4 | Tags: 
-
-7. Colorless but Never Dull: Population Genomics, Hybridization, and Color Evolution in Southern Africa's “White” Darkling Beetles ( Onymacris )
-   Ecology and Evolution · Quayle et al.
-   https://doi.org/10.1002/ece3.74764
-   Population genomics of Namib darkling beetles shows hybridisation among white and black taxa and repeated evolution of white colouration.
-   Topics: Hybridisation, Colour evolution | Score: 4 | Tags: 
-
-8. Genetic Integrity of Selected Brown Trout Populations From Pomeranian Lake District: A Quest for Autochthony
-   Ecology and Evolution · Horbacz et al.
-   https://doi.org/10.1002/ece3.74743
-   Genetic screening of Pomeranian brown trout identifies a few autochthonous populations largely free of stocking introgression, which should be prioritised for protection.
-   Topics: Introgression from stocking, Conservation units | Score: 4 | Tags: 
-
-9. Beyond a Single Marker: Comparative Performance of SSR and EPIC Markers Reveals Complementary Genetic Inference in East African Oreochromis Species
-   Ecology and Evolution · Kwikiriza et al.
-   https://doi.org/10.1002/ece3.74735
-   SSR and EPIC markers give complementary rather than redundant inference of diversity and structure in East African tilapia.
-   Topics: Methods, Genetic monitoring | Score: 4 | Tags: #methods
-
-10. Environmental Drivers of Genetic Differentiation in a Seasonally Connected Archipelago
-   Ecology and Evolution · Khadka et al.
-   https://doi.org/10.1002/ece3.74716
-   In a seasonally connected lake archipelago, environmental factors shape genetic differentiation more than geographic distance does.
-   Topics: Landscape genetics, Connectivity | Score: 4 | Tags: 
-
-11. Sensitivity of Landscape Genomic Outlier Detection to Outbreak Dynamics
-   Ecology and Evolution · Fontenelle et al.
-   https://doi.org/10.1002/ece3.74794
-   Simulations show that landscape-genomic outlier tests become unreliable in outbreaking species whose population size and connectivity fluctuate.
-   Topics: Methods, Landscape genomics | Score: 4 | Tags: #methods
-
-12. Effects of Historical Isolation and Current River Fragmentation on the Genetic Structure of a Freshwater Fish
-   Ecology and Evolution · Garrastatxu et al.
-   https://doi.org/10.1002/ece3.74633
-   Both historical catchment isolation and modern river barriers structure genetic variation in a freshwater fish.
-   Topics: Fragmentation, Population structure | Score: 4 | Tags: 
-
-13. Genetic Structure of Harbour Seals Phoca vitulina vitulina Along the Coast of Norwegian Mainland: Implications for Management
-   Ecology and Evolution · Quintela et al.
-   https://doi.org/10.1002/ece3.74648
-   Genetic structure of Norwegian harbour seals does not match county management units, informing quota setting.
-   Topics: Management units, Population structure | Score: 4 | Tags: 
-
-14. Mitochondrial Phylogeny Reveals Deep Intraspecific Divergence and Fine‐Scale Regional Structure in Orangutans
+2. Mitochondrial Phylogeny Reveals Deep Intraspecific Divergence and Fine‐Scale Regional Structure in Orangutans
    Ecology and Evolution · Mantovani et al.
    https://doi.org/10.1002/ece3.74709
    287 mitogenomes reveal deep intraspecific divergence and fine-scale regional structure in Sumatran and Bornean orangutans.
    Topics: Phylogeography, Conservation units | Score: 4 | Tags: 
 
-15. Siblings in Flight: Unravelling Reproductive Barriers Between Two Butterfly Sister Species
-   Ecology and Evolution · Torrado‐Blanco et al.
-   https://doi.org/10.1002/ece3.74533
-   Genetic and behavioural data show which prezygotic barriers keep two sympatric Erebia butterflies apart.
-   Topics: Reproductive isolation | Score: 4 | Tags: 
-
 
 == BMC Ecology and Evolution ==
 
-1. Meiotic recombination spans almost entire chromosome arms in a fully monoarmed karyotype of an African annual killifish Nothobranchius virgatus
-   BMC Ecology and Evolution · Sidorov et al.
-   https://doi.org/10.1186/s12862-026-02607-8
-   In a killifish with an entirely monoarmed karyotype, recombination spans almost the full chromosome arm.
-   Topics: Recombination landscape, Karyotype | Score: 4 | Tags: 
-
-2. Inbreeding without consequences? Limited effects of inbreeding on life-history and performance traits in Hermetia illucens
+1. Inbreeding without consequences? Limited effects of inbreeding on life-history and performance traits in Hermetia illucens
    BMC Ecology and Evolution · Klüber et al.
    https://doi.org/10.1186/s12862-026-02609-6
    Inbreeding has surprisingly little effect on life history in black soldier fly colonies, possibly owing to purging.
@@ -1232,37 +551,25 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
 
 == BMC Genomics ==
 
-1. A near telomere-to-telomere gap-free genome assembly of the Chinese indigenous Guanling cattle
-   BMC Genomics · Zhou et al.
-   https://doi.org/10.1186/s12864-026-13538-5
-   This is a near telomere-to-telomere, gap-free genome of an indigenous Chinese cattle breed.
-   Topics: Genomic resources, Domestication | Score: 4 | Tags: #data
-
-2. High-quality genome assembly of Urial identifies candidate structural variants for sheep body-size evolution
+1. High-quality genome assembly of Urial identifies candidate structural variants for sheep body-size evolution
    BMC Genomics · Gao et al.
    https://doi.org/10.1186/s12864-026-13435-x
    A high-quality genome of the wild urial identifies structural variants that are candidates for body-size evolution in sheep.
    Topics: Genomic resources, Domestication | Score: 4 | Tags: #data
 
-3. The influence of GC-biased gene conversion and recombination rates on the broad-scale patterns of the Pongo genome
-   BMC Genomics · Mikula et al.
-   https://doi.org/10.1186/s12864-026-13440-0
-   HMM segmentation of orangutan genomes shows how GC-biased gene conversion and recombination shape broad-scale base composition.
-   Topics: Recombination, Genome evolution | Score: 4 | Tags: 
-
-4. A Hu sheep reference panel enables accurate genotype imputation from low-coverage whole genome sequencing data
+2. A Hu sheep reference panel enables accurate genotype imputation from low-coverage whole genome sequencing data
    BMC Genomics · Zhang et al.
    https://doi.org/10.1186/s12864-026-13603-z
    A Hu sheep reference panel enables accurate imputation from low-coverage WGS.
    Topics: Methods, Imputation | Score: 4 | Tags: #methods, #data
 
-5. Genetic diversity and adaptation to Mongolian Plateau environment of three Inner Mongolia indigenous cattle breeds
+3. Genetic diversity and adaptation to Mongolian Plateau environment of three Inner Mongolia indigenous cattle breeds
    BMC Genomics · Wang et al.
    https://doi.org/10.1186/s12864-026-13520-1
    Three indigenous Inner Mongolian cattle breeds show distinct diversity and selection footprints for plateau adaptation.
    Topics: Domestication, Local adaptation | Score: 3 | Tags: 
 
-6. Hidden in repeats: genome architecture and chromosomal diversification in New World vultures (Cathartidae)
+4. Hidden in repeats: genome architecture and chromosomal diversification in New World vultures (Cathartidae)
    BMC Genomics · de Oliveira et al.
    https://doi.org/10.1186/s12864-026-13576-z
    Repetitive DNA drives chromosomal diversification in New World vultures despite a stable diploid number.
@@ -1295,29 +602,11 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    This study assesses which vertebrates have the genetic and demographic potential for evolutionary rescue under environmental change. No abstract was available yet, so this is based on the title.
    Topics: Evolutionary rescue, Global change responses | Score: 4 | Tags: 
 
-5. The evolution of temporal reproductive isolation: Displacement of breeding and hatching phenology in sympatric North American skinks
-   American Naturalist · Karin et al.
-   https://doi.org/10.1086/745193
-   Displacement of breeding and hatching phenology contributes to temporal reproductive isolation between sympatric North American skinks. No abstract was available yet, so this is based on the title.
-   Topics: Reproductive isolation | Score: 4 | Tags: 
-
-6. From Genes to Populations: Evolutionary Responses to Selective Fishing Vary with Genetic Architecture
-   American Naturalist · Lamarins et al.
-   https://doi.org/10.1086/743448
-   Evolutionary responses to selective fishing differ markedly depending on the genetic architecture of the targeted traits. No abstract was available yet, so this is based on the title.
-   Topics: Harvest-induced evolution, Genetic architecture | Score: 4 | Tags: 
-
-7. Temporal fluctuations in the width of the fitness landscape have antagonistic effects on evolutionary rescue
+5. Temporal fluctuations in the width of the fitness landscape have antagonistic effects on evolutionary rescue
    American Naturalist · Godineau et al.
    https://doi.org/10.1086/745165
    A model shows that temporal fluctuations in the width of the fitness peak can both help and hinder evolutionary rescue. No abstract was available yet, so this is based on the title.
    Topics: Evolutionary rescue, Theory | Score: 3 | Tags: 
-
-8. Plasticity promotes persistence and evolution in novel environments
-   American Naturalist · Harmon et al.
-   https://doi.org/10.1086/744951
-   Experiments show that phenotypic plasticity promotes population persistence and subsequent evolution in novel environments.
-   Topics: Plasticity, Evolutionary rescue | Score: 3 | Tags: 
 
 
 == Philosophical Transactions B ==
@@ -1329,72 +618,27 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    Topics: Inbreeding depression, Ageing | Score: 4 | Tags: #review
 
 
+== PLOS ONE ==
+
+1. Genetic analysis of 7,000 year old preserved goat leather from Cueva de los Murciélagos (Albuñol, Spain)
+   PLOS ONE · Erven et al.
+   https://doi.org/10.1371/journal.pone.0358468
+   Genome-wide data from Neolithic leather show it came from a domestic goat of European ancestry with closest affinity to a modern northern Iberian breed, which points to herd continuity from the Neolithic to today.
+   Topics: Ancient DNA, Domestication | Score: 3 | Tags: 
+
+
 == Current Biology ==
 
-1. Source population identity predicts success better than environmental matching in stickleback introductions
-   Current Biology · Eckert et al.
-   https://doi.org/10.1016/j.cub.2026.10.070
-   In replicated introductions of more than 12,000 stickleback, source-population identity predicted success better than environmental matching, which matters for choosing translocation sources.
-   Topics: Translocation, Local adaptation | Score: 5 | Tags: 
-
-2. Drift drives phenotypic evolution in a rapid island radiation of kingfishers
+1. Drift drives phenotypic evolution in a rapid island radiation of kingfishers
    Current Biology · McCullough et al.
    https://doi.org/10.1016/j.cub.2026.10.056
    Across an island kingfisher radiation, drift rather than selection best explains rapid plumage evolution, linked to population demography.
    Topics: Drift, Speciation | Score: 4 | Tags: 
 
-3. Rapid spread of nutritional Wolbachia symbionts across and within solitary bee species
-   Current Biology · Preuß et al.
-   https://doi.org/10.1016/j.cub.2026.10.035
-   Nutritional Wolbachia spread rapidly across and within solitary bee species.
-   Topics: Symbiont spread | Score: 3 | Tags: 
-
-
-== American Journal of Botany ==
-
-1. Genetic diversity and differentiation of a partial mycoheterotrophic orchid ( Cymbidium macrorhizon ) under urbanization
-   American Journal of Botany · Ishii et al.
-   https://doi.org/10.1002/ajb2.70287
-   Along urban–rural gradients, a partially mycoheterotrophic orchid keeps genetic diversity but shows differentiation shaped by its life history.
-   Topics: Urbanisation, Genetic diversity | Score: 4 | Tags: #plants
-
-2. Fine‐scale genetic structure of the cloud forest tree Ocotea psychotrioides revealed by genome‐wide SNP data
-   American Journal of Botany · Hurtado‐Reveles et al.
-   https://doi.org/10.1002/ajb2.70285
-   Genome-wide SNPs reveal strong fine-scale structure among cloud-forest fragments in an endemic Mexican tree.
-   Topics: Population structure, Fragmentation | Score: 4 | Tags: #plants
-
-3. Ecological and evolutionary drivers of genomic diversity in the wild squash Cucurbita cordata
-   American Journal of Botany · Aguirre‐Planter et al.
-   https://doi.org/10.1002/ajb2.70291
-   Geography, environment and demographic history jointly shape genomic diversity in the desert wild squash Cucurbita cordata.
-   Topics: Population genomics, Crop wild relatives | Score: 4 | Tags: #plants
-
-4. A tribal‐scale phylogenomic perspective on ancestry and major lineages of the allotetraploid Hawaiian silversword alliance (Madieae, Compositae)
-   American Journal of Botany · Baldwin et al.
-   https://doi.org/10.1002/ajb2.70284
-   Phylogenomics resolves the subgenome ancestry of the allotetraploid Hawaiian silversword alliance.
-   Topics: Polyploidy, Phylogenomics | Score: 3 | Tags: #plants
-
-
-== Trends in Genetics ==
-
-1. Understanding distributed genomes: assessing the evidence from animal pangenomes
-   Trends in Genetics · Van Belleghem et al.
-   https://doi.org/10.1016/j.tig.2026.10.005
-   This review uses animal pangenomes to show how variation missing from single references enters population and evolutionary analyses.
-   Topics: Pangenomics | Score: 3 | Tags: #review
-
 
 == Journal of Applied Ecology ==
 
-1. Spatial conservation planning influences coral adaptive potential
-   Journal of Applied Ecology · Forrest et al.
-   https://doi.org/10.1111/1365-2664.70650
-   Eco-evolutionary simulations show MPA network design influences coral adaptive potential under warming.
-   Topics: Adaptive potential, Conservation planning | Score: 3 | Tags: 
-
-2. Optimizing benefit–cost ratios of hellbender reintroductions
+1. Optimizing benefit–cost ratios of hellbender reintroductions
    Journal of Applied Ecology · Brooks et al.
    https://doi.org/10.1111/1365-2664.70663
    A cost–benefit analysis identifies the captive-rearing strategies that make hellbender reintroductions most efficient.
@@ -1408,14 +652,3 @@ Gaps. Elsevier/Cell Press journals (Current Biology, TREE, Trends in Genetics, A
    https://doi.org/10.1093/beheco/arag158
    Fitness benefits of dispersal depend on population size and density in opposite ways for males and females.
    Topics: Dispersal, Sexual conflict | Score: 3 | Tags: 
-
-
-== Borderline ==
-
-- Genetic analysis of 7,000 year old preserved goat leather from Cueva de los Murciélagos (Albuñol, Spain), PLOS ONE, https://doi.org/10.1371/journal.pone.0358468. Ancient DNA of a Neolithic domestic goat (not ibex) with affinity to a modern Iberian breed. Score 3, below the ≥4 needed for PLOS ONE.
-- Mitogenomic Evidence of Host Plasticity and Strict Phylogeographic Restriction in the Avian Malaria Parasite Plasmodium, Ecology and Evolution, https://doi.org/10.1002/ece3.74821. Score 3, below the ≥4 needed for Ecology and Evolution.
-- Genetic Diversity and Population Structure of Macrobrachium nipponense in the Upper Huaihe River Basin, Ecology and Evolution, https://doi.org/10.1002/ece3.74772. A routine diversity survey of a commercial prawn, score 3.
-- Divergent responses to copper and nutrients in genetically distinct kelp populations sourced across an urbanisation gradient, Journal of Applied Ecology, https://doi.org/10.1111/1365-2664.70628. Score 2: mostly ecophysiology, with only a light genetic angle.
-- Three new species of Isospora infecting the Song Sparrow Melospiza melodia, Systematic Parasitology, https://doi.org/10.1007/s11230-026-10305-8. Focal species, but excluded under 4.3 as descriptive taxonomy; listed here in case it is wanted.
-- Die Wasseramsel Cinclus cinclus: Eine Überlebenskünstlerin im Wasser und in der Höhe, naturamonta, https://doi.org/10.70787/nm_2026/3_gri. Focal species, but excluded under 4.3 as a short natural-history note (dippers at 2,400 m in Austria).
-- Spanish ibex, deer, rabbits, and other biotic resources in the Alicante Mountains (Spain), Archaeological and Anthropological Sciences, https://doi.org/10.1007/s12520-026-02603-5. Ibex, but zooarchaeology of Magdalenian hunting with no genetic content.
