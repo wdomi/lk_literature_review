@@ -42,7 +42,7 @@ main { padding-block: 6px 64px; }
 h2 { font-family: var(--f-display); font-weight: 500; font-size: 1.15rem; margin: 28px 0 10px; display: flex; gap: 10px; align-items: baseline; }
 h2 .n { font-family: var(--f-mono); font-size: .78rem; color: var(--muted); font-weight: 400; }
 ol.papers { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.paper { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+.paper { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 14px; align-items: start; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
 .paper.imp { border-left: 3px solid var(--gold); }
 .title { font-weight: 600; line-height: 1.35; }
 .title a { color: inherit; text-decoration: none; } .title a:hover { text-decoration: underline; }
@@ -55,12 +55,12 @@ ol.papers { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .sum { margin: 6px 0 0; font-size: .92rem; }
 .topics { font-size: .8rem; color: var(--muted); margin-top: 4px; }
 .empty { color: var(--muted); padding: 24px 0; }
-.vote { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
-.vote button { font: inherit; font-size: .8rem; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; }
+.vote { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
+.vote button { white-space: nowrap; font: inherit; font-size: .8rem; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; }
 .vote button:hover:not(:disabled) { color: var(--fg); border-color: var(--muted); }
 .vote button[aria-pressed="true"] { border-color: var(--drop); background: var(--drop-soft); color: var(--drop); }
 .vote button:disabled { cursor: default; opacity: .6; }
-.vote .tally { font-size: .8rem; color: var(--drop); }
+.vote .tally { font-size: .75rem; color: var(--drop); white-space: nowrap; }
 .notice { font-size: .8rem; color: var(--muted); }
 .notice.err { color: var(--gold); }
 footer { color: var(--muted); font-size: .8rem; padding-block: 0 40px; }
@@ -70,7 +70,7 @@ footer { color: var(--muted); font-size: .8rem; padding-block: 0 40px; }
 <header class="intro wrap">
   <div class="eyebrow">Monthly journal review · online Nov 1–30, 2026</div>
   <h1>Journal Review, November 2026</h1>
-  <p>The group's 89 picks for November: 8 papers on our own species and 81 others in conservation genetics, inbreeding, population-genetic theory and related fields. You can sort the list by topic, journal or score, filter by tag, and click a title to open the paper. If you think a paper isn't relevant for the group, click "Not relevant" under it. Your vote counts once, and you can take it back by clicking again.</p>
+  <p>The group's 89 picks for November: 8 papers on our own species and 81 others in conservation genetics, inbreeding, population-genetic theory and related fields. You can sort the list by topic, journal or score, filter by tag, and click a title to open the paper. If you think a paper isn't relevant for the group, click "Not relevant" on the right of it. Your vote counts once, and you can take it back by clicking again.</p>
 </header>
 
 <div class="bar">
@@ -133,7 +133,7 @@ async function initVotes() {
   }, e => { clearTimeout(t); note("Votes are unavailable (" + e.code + ").", true); });
   if (myId && user && (await user.can("data.write")) !== false) {
     voteRef = db.collection("votes").doc(myId); canVote = true;
-    note("Click \"Not relevant\" under any paper you think the group can skip.");
+    note("Click \"Not relevant\" next to any paper you think the group can skip.");
   } else {
     note("You can see the votes but not vote. Ask the page owner for access that lets you use the page.");
   }
@@ -176,15 +176,16 @@ function card(p) {
   sc.append(el("span", null, " " + p.score)); m.append(sc);
   if (p.important) m.append(el("span", "tag imp", "Important"));
   p.tags.filter(x => x.startsWith("#")).forEach(x => m.append(el("span", "tag", x)));
-  li.append(t, m, el("p", "sum", p.summary));
-  li.append(el("div", "topics", view === "topic" ? p.topics : p.theme + " · " + p.topics));
+  // Two columns: paper details on the left, the "Not relevant" vote on the right.
+  const body = el("div");
+  body.append(t, m, el("p", "sum", p.summary), el("div", "topics", view === "topic" ? p.topics : p.theme + " · " + p.topics));
   const v = el("div", "vote"); const k = keyOf(p), n = voteCount(k), mine = myVotes.has(k);
-  const b = el("button", null, mine ? "You voted: not relevant" : "Not relevant");
+  const b = el("button", null, mine ? "Not relevant ✓" : "Not relevant");
   b.type = "button"; b.setAttribute("aria-pressed", String(mine)); b.disabled = !canVote;
   b.title = canVote ? (mine ? "Click to take your vote back" : "Vote that this paper isn't relevant for the group") : "Sign in to claude.ai to vote";
   b.onclick = () => toggleVote(k);
-  v.append(b); if (n) v.append(el("span", "tally", n + (n === 1 ? " person thinks" : " people think") + " it's not relevant"));
-  li.append(v);
+  v.append(b); if (n) v.append(el("span", "tally", n + (n === 1 ? " vote" : " votes")));
+  li.append(body, v);
   return li;
 }
 
